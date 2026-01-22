@@ -1,0 +1,423 @@
+{
+  "ipo": {
+    "chittorgarh_id": 2526,
+    "company_name": "Shadowfax Technologies Ltd.",
+    "slug": "shadowfax-technologies-ipo",
+    "source_url": "https://www.chittorgarh.com/ipo/shadowfax-technologies-ipo/2526/",
+    "type": "MAINBOARD",
+    "status": "OPEN",
+    "issue_type": "MIXED",
+    "sale_type": "Book Built Issue",
+    "exchange": "BSE, NSE",
+    "stock_symbol": null,
+    "sector": "Logistics",
+    "incorporation_year": 2016,
+    "company_description": "Incorporated in June 2016, Shadowfax Technologies Ltd is a logistics solution provider company in India. The company offers e-commerce express parcel delivery and a suite of value-added offerings. Its service offerings include e-commerce and D2C delivery, hyperlocal & quick commerce within hours or same day, and SMS & personal courier services through Shadowfax's Flash app. The company's nationwide logistics network includes 4,299 touchpoints across first- and last-mile centres and sort centres as of September 30, 2025, serving 14,758 pin codes. It is supported by over 3.50 million sq ft of operational space, including 53 sort centres covering 1.80 million sq ft, for shipment consolidation, sorting, and dispatch. The company leases its logistics facilities and linehaul, owning automation and machinery for control. It operates a dedicated fleet of over 3,000 trucks daily as part of its asset-light linehaul network. As of September 30, 2025, the company's platform had 205,864 Average Quarterly Unique Transacting Delivery Partners. The company's clients include Meesho, Flipkart, Myntra, Swiggy, Bigbasket, Zepto, Nykaa, Blinkit, Kartrocket, Zomato, Uber, Pincode, Purplle, Licious, ONDC, Magicpin, among others. As of September 30, 2025, the company had 4,472 permanent employees and 17,182 contract workers.",
+    "logo_url": "https://www.chittorgarh.net/images/ipo/shadowfax-ipo-logo.png",
+    "face_value": 10,
+    "price_band_low": 118,
+    "price_band_high": 124,
+    "issue_price": null,
+    "listing_price": null,
+    "closing_price_day1": null,
+    "first_day_high": null,
+    "first_day_low": null,
+    "current_price": null,
+    "price_52_week_high": null,
+    "price_52_week_low": null,
+    "price_52_week_high_date": null,
+    "price_52_week_low_date": null,
+    "total_issue_shares": 153812096,
+    "total_issue_amount": 1907.27,
+    "fresh_issue_shares": 80645161,
+    "fresh_issue_amount": 1000.00,
+    "ofs_shares": 73166935,
+    "ofs_amount": 907.27,
+    "lot_size": 120,
+    "min_investment_retail": 14880,
+    "employee_discount": null,
+    "shares_pre_issue": 497488085,
+    "shares_post_issue": 578133246,
+    "open_date": "2026-01-20",
+    "close_date": "2026-01-22",
+    "allotment_date": "2026-01-23",
+    "refund_date": "2026-01-27",
+    "credit_date": "2026-01-27",
+    "listing_date": "2026-01-28",
+    "anchor_bid_date": "2026-01-19",
+    "gmp_current": null,
+    "gmp_updated_at": null,
+    "subscription_total": 0.68,
+    "subscription_qib": 0.40,
+    "subscription_nii": 0.41,
+    "subscription_bnii": 0.25,
+    "subscription_snii": 0.71,
+    "subscription_retail": 1.93,
+    "subscription_employee": 1.72,
+    "subscription_shareholder": null,
+    "subscription_market_maker": null,
+    "total_applications": 185646,
+    "subscription_updated_at": "2026-01-22T11:29:53+05:30",
+    "promoter_names": ["Abhishek Bansal", "Vaibhav Khandelwal"],
+    "promoter_holding_pre": 19.13,
+    "promoter_holding_post": 80.87,
+    "pe_ratio_pre": 1017.96,
+    "pe_ratio_post": 170.39,
+    "eps_pre": 0.12,
+    "eps": 0.73,
+    "roe": null,
+    "ronw": 3.03,
+    "roce": null,
+    "pat_margin": null,
+    "ebitda_margin": 2.86,
+    "debt_to_equity": 0.21,
+    "price_to_book": 8.97,
+    "market_cap_at_issue": 7168.85,
+    "anchor_amount": 856.02,
+    "anchor_shares": 69033955,
+    "anchor_investors_pdf": "https://www.chittorgarh.net/reports/anchor-investor/shadowfax-technologies-anchor-list.pdf",
+    "anchor_lock_in_30_days_date": "2026-02-22",
+    "anchor_lock_in_90_days_date": "2026-04-23",
+    "market_maker_name": null,
+    "market_maker_shares": null,
+    "listing_gain_amount": null,
+    "listing_gain_percent": null,
+    "bse_code": null,
+    "nse_symbol": null,
+    "strengths": [
+      "Agile and customisable logistics services that enable faster go-to-market for clients",
+      "Largest last-mile gig-based delivery partner infrastructure",
+      "Network infrastructure serves as the backbone of efficient and scalable delivery system",
+      "Proprietary and agile technology capabilities",
+      "Proven business model, with focus on profitability, while delivering healthy growth",
+      "Experienced management team supported by entrepreneurial founders"
+    ],
+    "risks": null,
+    "verdict": null,
+    "company_address": "3rd Floor, Shilpitha Tech Park, Sy No. 55/3 & 55/4, Outer Ring Road, Devarabisanahalli Village, Bellandur, Varthur Hobli, Bengaluru, Karnataka, 560103",
+    "company_phone": null,
+    "company_email": "hello@shadowfax.in",
+    "company_website": "https://www.shadowfax.in/",
+    "registrar_name": "Kfin Technologies Ltd.",
+    "registrar_address": null,
+    "registrar_phone": "04067162222, 04079611000",
+    "registrar_email": "shadowfax.ipo@kfintech.com",
+    "registrar_website": "https://ipostatus.kfintech.com/",
+    "lead_managers": [
+      "ICICI Securities Ltd.",
+      "Morgan Stanley India Co. Pvt. Ltd.",
+      "JM Financial Ltd."
+    ],
+    "drhp_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/shadowfax-technologies-limited-udrhp-i_97586.html",
+    "rhp_url": "https://www.sebi.gov.in/filings/public-issues/jan-2026/shadowfax-technologies-limited-rhp_99123.html",
+    "final_prospectus_url": null,
+    "anchor_details_url": "https://www.chittorgarh.net/reports/anchor-investor/shadowfax-technologies-anchor-list.pdf",
+    "basis_of_allotment_url": null,
+    "raw_markdown": null,
+    "created_at": null,
+    "updated_at": null,
+    "last_crawled_at": "2026-01-22T06:03:51.950Z"
+  },
+  "financials": [
+    {
+      "period": "H1 FY26",
+      "period_end_date": "2025-09-30",
+      "is_restated": true,
+      "is_consolidated": true,
+      "assets": 1453.16,
+      "revenue": 1819.80,
+      "profit_after_tax": 21.04,
+      "ebitda": 64.34,
+      "net_worth": 693.53,
+      "reserves_surplus": 281.26,
+      "total_borrowing": 147.44,
+      "debt_to_equity": 0.21,
+      "ronw": 3.03,
+      "ebitda_margin": 2.86,
+      "price_to_book": null
+    },
+    {
+      "period": "FY25",
+      "period_end_date": "2025-03-31",
+      "is_restated": true,
+      "is_consolidated": true,
+      "assets": 1259.26,
+      "revenue": 2514.66,
+      "profit_after_tax": 6.06,
+      "ebitda": 56.19,
+      "net_worth": 660.43,
+      "reserves_surplus": 248.16,
+      "total_borrowing": 132.23,
+      "debt_to_equity": 0.20,
+      "ronw": 0.97,
+      "ebitda_margin": 1.96,
+      "price_to_book": 8.97
+    },
+    {
+      "period": "FY24",
+      "period_end_date": "2024-03-31",
+      "is_restated": true,
+      "is_consolidated": true,
+      "assets": 786.14,
+      "revenue": 1896.48,
+      "profit_after_tax": -11.88,
+      "ebitda": 11.37,
+      "net_worth": 421.78,
+      "reserves_surplus": 172.47,
+      "total_borrowing": 40.33,
+      "debt_to_equity": null,
+      "ronw": null,
+      "ebitda_margin": null,
+      "price_to_book": null
+    },
+    {
+      "period": "FY23",
+      "period_end_date": "2023-03-31",
+      "is_restated": true,
+      "is_consolidated": true,
+      "assets": 442.73,
+      "revenue": 1422.89,
+      "profit_after_tax": -142.64,
+      "ebitda": -113.47,
+      "net_worth": 176.32,
+      "reserves_surplus": 171.20,
+      "total_borrowing": 66.69,
+      "debt_to_equity": null,
+      "ronw": null,
+      "ebitda_margin": null,
+      "price_to_book": null
+    }
+  ],
+  "subscription_history": [
+    {
+      "day_number": 3,
+      "recorded_at": "2026-01-22T11:29:53+05:30",
+      "qib_subscription": 0.40,
+      "qib_shares_offered": 46022638,
+      "qib_shares_bid": 18286080,
+      "nii_subscription": 0.41,
+      "nii_shares_offered": 23011319,
+      "nii_shares_bid": 9334920,
+      "bnii_subscription": 0.25,
+      "bnii_shares_offered": 15340879,
+      "bnii_shares_bid": 3874080,
+      "snii_subscription": 0.71,
+      "snii_shares_offered": 7670440,
+      "snii_shares_bid": 5460840,
+      "retail_subscription": 1.93,
+      "retail_shares_offered": 15340879,
+      "retail_shares_bid": 29679720,
+      "employee_subscription": 1.72,
+      "employee_shares_offered": 403226,
+      "employee_shares_bid": 693120,
+      "shareholder_subscription": null,
+      "shareholder_shares_offered": null,
+      "shareholder_shares_bid": null,
+      "market_maker_subscription": null,
+      "market_maker_shares_offered": null,
+      "market_maker_shares_bid": null,
+      "total_subscription": 0.68,
+      "total_shares_offered": 84778062,
+      "total_shares_bid": 57993840,
+      "applications_count": 185646
+    }
+  ],
+  "gmp_history": [],
+  "price_history": [],
+  "anchor_investors": [],
+  "objectives": [
+    {
+      "objective": "Funding of capital expenditure requirements of the Company in relation to the network infrastructure",
+      "amount": 423.43,
+      "sort_order": 1
+    },
+    {
+      "objective": "Funding of lease payments for new first mile centers, last mile centers and sort centers",
+      "amount": 138.64,
+      "sort_order": 2
+    },
+    {
+      "objective": "Funding of branding, marketing and communication costs",
+      "amount": 88.57,
+      "sort_order": 3
+    },
+    {
+      "objective": "Unidentified inorganic acquisitions and general corporate purposes",
+      "amount": null,
+      "sort_order": 4
+    }
+  ],
+  "reservation_categories": [
+    {
+      "category": "QIB",
+      "shares_offered": 115056593,
+      "percentage": 74.80,
+      "min_investment": null,
+      "max_allottees": null
+    },
+    {
+      "category": "Anchor",
+      "shares_offered": 69033955,
+      "percentage": 44.88,
+      "min_investment": null,
+      "max_allottees": null
+    },
+    {
+      "category": "QIB_EX_ANCHOR",
+      "shares_offered": 46022638,
+      "percentage": 29.92,
+      "min_investment": null,
+      "max_allottees": null
+    },
+    {
+      "category": "NII",
+      "shares_offered": 23011319,
+      "percentage": 14.96,
+      "min_investment": null,
+      "max_allottees": null
+    },
+    {
+      "category": "bNII",
+      "shares_offered": 15340879,
+      "percentage": 9.97,
+      "min_investment": 1011840,
+      "max_allottees": 9131
+    },
+    {
+      "category": "sNII",
+      "shares_offered": 7670440,
+      "percentage": 4.99,
+      "min_investment": 208320,
+      "max_allottees": 4565
+    },
+    {
+      "category": "Retail",
+      "shares_offered": 15340879,
+      "percentage": 9.97,
+      "min_investment": 14880,
+      "max_allottees": 127840
+    },
+    {
+      "category": "Employee",
+      "shares_offered": 403226,
+      "percentage": 0.26,
+      "min_investment": null,
+      "max_allottees": null
+    }
+  ],
+  "lot_categories": [
+    {
+      "category": "Retail Min",
+      "lots": 1,
+      "shares": 120,
+      "amount": 14880
+    },
+    {
+      "category": "Retail Max",
+      "lots": 13,
+      "shares": 1560,
+      "amount": 193440
+    },
+    {
+      "category": "sHNI Min",
+      "lots": 14,
+      "shares": 1680,
+      "amount": 208320
+    },
+    {
+      "category": "sHNI Max",
+      "lots": 67,
+      "shares": 8040,
+      "amount": 996960
+    },
+    {
+      "category": "bHNI Min",
+      "lots": 68,
+      "shares": 8160,
+      "amount": 1011840
+    }
+  ],
+  "peers": [],
+  "faqs": [
+    {
+      "question": "What is the Shadowfax Technologies IPO?",
+      "answer": "Shadowfax Technologies IPO is a main-board IPO of 15,38,12,096 equity shares of the face value of ₹10 aggregating up to ₹1,907 Crores. The issue is priced at ₹118 to ₹124. The minimum order quantity is 120. The IPO opens on Tue, Jan 20, 2026, and closes on Thu, Jan 22, 2026. Kfin Technologies Ltd. is the registrar for the IPO. The shares are proposed to be listed on BSE, NSE.",
+      "sort_order": 1
+    },
+    {
+      "question": "How to apply in Shadowfax Technologies IPO through Zerodha?",
+      "answer": "Zerodha customers can apply online in Shadowfax Technologies IPO using UPI as a payment gateway. Zerodha customers can apply in Shadowfax Technologies IPO by login into Zerodha Console (back office) and submitting an IPO application form. Steps: 1. Visit the Zerodha website and login to Console. 2. Go to Portfolio and click the IPOs link. 3. Go to the 'Shadowfax Technologies IPO' row and click the 'Bid' button. 4. Enter your UPI ID, Quantity, and Price. 5. Submit IPO application form. 6. Visit the UPI App (net banking or BHIM) to approve the mandate.",
+      "sort_order": 2
+    },
+    {
+      "question": "When Shadowfax Technologies IPO will open?",
+      "answer": "The Shadowfax Technologies IPO opens on Tue, Jan 20, 2026 and closes on Thu, Jan 22, 2026.",
+      "sort_order": 3
+    },
+    {
+      "question": "What is the lot size of Shadowfax Technologies IPO?",
+      "answer": "Shadowfax Technologies IPO lot size is 120, and the minimum amount required for application is ₹14,880.",
+      "sort_order": 4
+    },
+    {
+      "question": "How to apply for Shadowfax Technologies IPO?",
+      "answer": "You can apply in Shadowfax Technologies IPO online using either UPI or ASBA as a payment method. ASBA IPO application is available in the net banking of your bank account. UPI IPO Application is offered by brokers who don't offer banking services.",
+      "sort_order": 5
+    },
+    {
+      "question": "When is Shadowfax Technologies IPO allotment?",
+      "answer": "The finalization of Basis of Allotment for Shadowfax Technologies IPO will be done on Friday, January 23, 2026, and the allotted shares will be credited to your demat account by Tue, Jan 27, 2026.",
+      "sort_order": 6
+    },
+    {
+      "question": "When is Shadowfax Technologies IPO listing date?",
+      "answer": "The Shadowfax Technologies IPO listing date is not yet announced. The tentative date of listing is Wed, Jan 28, 2026.",
+      "sort_order": 7
+    }
+  ],
+  "basis_of_allotment": [],
+  "expenses": [
+    {"expense_type": "BRLM_FEES", "description": "Fees payable to the BRLM and commissions", "amount": null, "sort_order": 1},
+    {"expense_type": "SCSB_COMMISSION", "description": "Selling commission payable to SCSBs", "amount": null, "sort_order": 2},
+    {"expense_type": "SYNDICATE_COMMISSION", "description": "Selling commission to Syndicate members", "amount": null, "sort_order": 3},
+    {"expense_type": "SPONSOR_BANK_FEES", "description": "Processing fees to Sponsor Bank", "amount": null, "sort_order": 4},
+    {"expense_type": "REGISTRAR_FEES", "description": "Fees payable to Registrar", "amount": null, "sort_order": 5},
+    {"expense_type": "PRINTING", "description": "Printing and stationery expenses", "amount": null, "sort_order": 6},
+    {"expense_type": "ADVERTISING", "description": "Advertising and marketing expenses", "amount": null, "sort_order": 7},
+    {"expense_type": "REGULATORY_FEES", "description": "Listing/SEBI/exchange fees", "amount": null, "sort_order": 8},
+    {"expense_type": "LEGAL_FEES", "description": "Fees payable to legal counsel", "amount": null, "sort_order": 9}
+  ],
+  "_metadata": {
+    "extracted_at": "2026-01-22",
+    "source_file": "www.chittorgarh.com_ipo_shadowfax-technologies-ipo_2526_.2026-01-22T06_03_51.950Z.md",
+    "amounts_unit": "Crores (INR)",
+    "schema_tables": {
+      "ipos": "Main table - all fields populated where data available (includes eps_pre, anchor lock-in dates)",
+      "ipo_financials": "4 periods extracted (H1 FY26, FY25, FY24, FY23) with KPIs (debt_to_equity, ronw, ebitda_margin, price_to_book)",
+      "ipo_subscription_history": "1 snapshot (Day 3) with shares offered/bid per category",
+      "ipo_gmp_history": "Empty - no GMP data in source",
+      "ipo_price_history": "Empty - IPO not yet listed",
+      "ipo_anchor_investors": "Empty - individual investor details not in source (PDF available)",
+      "ipo_objectives": "4 objectives extracted",
+      "ipo_reservation_categories": "8 categories extracted",
+      "ipo_lot_categories": "5 categories extracted",
+      "ipo_peers": "Empty - peer comparison data not in source",
+      "ipo_faqs": "7 FAQs extracted",
+      "ipo_basis_of_allotment": "Empty - IPO not yet allotted",
+      "ipo_expenses": "9 expense categories (placeholder amounts - need RHP parsing)"
+    },
+    "notes": [
+      "All financial amounts are in Indian Rupees (Crores)",
+      "Subscription data is a snapshot from Day 3 (Jan 22, 2026, 11:29:53 AM)",
+      "Post-IPO EPS (0.73) is calculated using annualized H1 FY26 earnings",
+      "Pre-IPO EPS (0.12) is calculated using FY25 full-year earnings",
+      "Promoter holding percentages appear swapped in source - pre-issue should be higher than post-issue",
+      "issue_type and sale_type now use TEXT instead of ENUM for flexibility",
+      "anchor_investors array is empty but PDF link available for parsing",
+      "Anchor lock-in dates calculated: 30 days from listing (Feb 22) and 90 days from listing (Apr 23)",
+      "KPI fields added to financials: debt_to_equity, ronw, ebitda_margin, price_to_book",
+      "Subscription history now includes shares_offered and shares_bid per category",
+      "Expenses array added with placeholder amounts (need RHP parsing for actual values)"
+    ]
+  }
+}

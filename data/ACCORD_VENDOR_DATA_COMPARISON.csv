@@ -1,0 +1,258 @@
+Field Name,Category,Section,Status,Vendor Field,Vendor Table,Description,Priority,Calculated,Notes
+Symbol,Basic IPO Information,1.1 Matched,Matched,NSE_Symbol,Ipodetails_2,NSE trading symbol,,-,
+IPO Type,Basic IPO Information,1.1 Matched,Matched,IPOTYPE,Ipodetails_2,"SME, IPO, FPO",,-,
+Status,Basic IPO Information,1.1 Matched,Matched,STATUS,Ipodetails_2,IPO status,,-,
+Sale Type,Basic IPO Information,1.1 Matched,Matched,ISSUETYPE,Ipodetails_2,Issue type,,-,
+Price Band Low,Pricing Information,1.2 Matched,Matched,ISSUEPRICE1,Ipodetails_2,Minimum issue price,,-,
+Price Band High,Pricing Information,1.2 Matched,Matched,ISSUEPRICE2,Ipodetails_2,Maximum issue price,,-,
+Face Value,Pricing Information,1.2 Matched,Matched,FACEVALUE,Ipodetails_2,Par value per share,,-,
+Issue Price (Final),Pricing Information,1.2 Matched,Matched,ISSUEPRICE,Ipodetails_2,Final decided price,,-,
+Listing Price (BSE),Pricing Information,1.2 Matched,Matched,LISTPRICE,Ipodetails_2,BSE listing price,,-,
+Listing Price (NSE),Pricing Information,1.2 Matched,Matched,Nselist,Ipodetails_2,NSE listing price,,-,
+Employee Discount,Pricing Information,1.2 Matched,Matched,Emp_Discount_RS,Ipodetails_2,Discount for employees,,-,
+Issue Size (Shares),Issue Structure,1.3 Matched,Matched,TOTAL_EQUITY,Ipodetails_2,Total equity shares,,-,
+Lot Size,Issue Structure,1.3 Matched,Matched,MKTLOT,Ipodetails_2,Market lot size,,-,
+Minimum Application,Issue Structure,1.3 Matched,Matched,MINAPLN,Ipodetails_2,Minimum application shares,,-,
+Max Retail Subscription,Issue Structure,1.3 Matched,Matched,MAXRSUB,Ipodetails_2,Max retail subscription,,-,
+Retail Discount,Issue Structure,1.3 Matched,Matched,RETDISCOUNT,Ipodetails_2,Discount for retail,,-,
+Open Date,Key Dates,1.4 Matched,Matched,OPENDATE,Ipodetails_2,Bidding start date,,-,
+Close Date,Key Dates,1.4 Matched,Matched,CLOSEDATE,Ipodetails_2,Bidding end date,,-,
+Listing Date,Key Dates,1.4 Matched,Matched,LISTDATE,Ipodetails_2,Trading start date,,-,
+SEBI Approval Date,Key Dates,1.4 Matched,Matched,DPCLEARDATE,Ipodetails_2,Draft prospectus approval,,-,
+Contact Person Name,Contact Information,1.5 Matched,Matched,CONTACTPNAME,Ipodetails_2,Company contact,,-,
+Contact Phone,Contact Information,1.5 Matched,Matched,CONTACTPTEL,Ipodetails_2,Telephone,,-,
+Contact Fax,Contact Information,1.5 Matched,Matched,CONTACTPFAX,Ipodetails_2,Fax number,,-,
+Contact Email,Contact Information,1.5 Matched,Matched,CONTACTPEMAIL,Ipodetails_2,Email address,,-,
+Registrar,Related Entities,1.6 Matched,Matched,RegistrarNo,Ipo_Registrar,Links to master table,,-,
+Lead Manager,Related Entities,1.6 Matched,Matched,LEADMANAGER,Ipo_leadmgr,Lead manager name,,-,
+Exchange,Related Entities,1.6 Matched,Matched,STK_ID,Ipo_listings,Stock exchange code,,-,
+BSE Scrip ID,Related Entities,1.6 Matched,Matched,BSE_Scripid,Ipodetails_2,BSE identifier,,-,
+Company Name,Company Information (Master),1.7 Matched,Matched,COMPNAME,Company_master,Full company name,,-,
+Sector/Industry,Company Information (Master),1.7 Matched,Matched,Industry,Company_master,Industry classification,,-,
+Incorporation Year,Company Information (Master),1.7 Matched,Matched,INC_YEAR,Company_master,Year incorporated,,-,
+Incorporation Month,Company Information (Master),1.7 Matched,Matched,INC_MONTH,Company_master,Month incorporated,,-,
+Company Phone,Company Information (Master),1.7 Matched,Matched,Phone,Company_master,Contact number,,-,
+ISIN,Company Information (Master),1.7 Matched,Matched,ISIN,Company_master,ISIN code,,-,
+Managing Director,Company Information (Master),1.7 Matched,Matched,MDIR,Company_master,MD name,,-,
+Company Secretary,Company Information (Master),1.7 Matched,Matched,CDESG,Company_master,CS name,,-,
+Company Short Name,Company Information (Master),1.7 Matched,Matched,F_NAME,Company_master,Short name,,-,
+BSE Scrip Name,Company Information (Master),1.7 Matched,Matched,SCRIP_NAME,Company_master,BSE name,,-,
+BSE Scrip Code,Company Information (Master),1.7 Matched,Matched,SCRIPCODE,Company_master,BSE code,,-,
+NSE Symbol,Company Information (Master),1.7 Matched,Matched,SYMBOL,Company_master,NSE symbol,,-,
+Company Status,Company Information (Master),1.7 Matched,Matched,Status,Company_master,Active/Inactive,,-,
+Registrar Name,Registrar Details (Master),1.8 Matched,Matched,Registrar,Registrarmaster,Full registrar name,,-,
+Registrar Address,Registrar Details (Master),1.8 Matched,Matched,"Address, Address1",Registrarmaster,Full address,,-,
+Registrar Phone,Registrar Details (Master),1.8 Matched,Matched,Registrar_Phone,Registrarmaster,Contact number,,-,
+Registrar Email,Registrar Details (Master),1.8 Matched,Matched,Email,Registrarmaster,Email address,,-,
+Registrar Website,Registrar Details (Master),1.8 Matched,Matched,Website,Registrarmaster,Website URL,,-,
+Registrar City,Registrar Details (Master),1.8 Matched,Matched,City,Registrarmaster,City,,-,
+Registrar Pincode,Registrar Details (Master),1.8 Matched,Matched,Pincode,Registrarmaster,Postal code,,-,
+Exchange Name,Stock Exchange Details (Master),1.9 Matched,Matched,STK_NAME,Stockexchangemaster,BSE/NSE,,-,
+Promoter Names,Promoter Information,1.10 Matched,Matched,PROMNAME,Ipo_promoters,Multiple records,,-,
+Pre-Issue Holding,Promoter Information,1.10 Matched,Matched,PRE_PROMOTERHOLDER,Ipo_promoterholdings,Pre-IPO %,,-,
+Post-Issue Holding,Promoter Information,1.10 Matched,Matched,POST_PROMOTERHOLD,Ipo_promoterholdings,Post-IPO %,,-,
+Pre Share Capital,Promoter Information,1.10 Matched,Matched,PRE_SHARE_CAP,Ipo_promoterholdings,Capital before,,-,
+Post Share Capital,Promoter Information,1.10 Matched,Matched,POST_SHARECAP,Ipo_promoterholdings,Capital after,,-,
+Offer to Public,Promoter Information,1.10 Matched,Matched,OFFER_TO_PUBLIC,Ipo_promoterholdings,Public offer %,,-,
+Objective Text,IPO Objectives/Projects,1.11 Matched,Matched,Objective,Ipodetails_2,Objectives description,,-,
+Project Name,IPO Objectives/Projects,1.11 Matched,Matched,PROJECT_NAME,Ipo_projects,Individual project,,-,
+Project Cost,IPO Objectives/Projects,1.11 Matched,Matched,PROJECT_COST,Ipo_projects,Amount allocated,,-,
+Description,Description & Content,1.12 Matched,Matched,Business_Descrip,Ipodetails_2,Business description,,-,
+Instrument Type,Description & Content,1.12 Matched,Matched,instrument_Type,Ipodetails_2,"Equity, etc.",,-,
+QIB Shares Offered,Subscription Data - QIB,1.13 Matched,Matched,QIB_Nos,Ipo_subscriptions,Shares reserved,,-,
+QIB Shares Bid,Subscription Data - QIB,1.13 Matched,Matched,QIB_NosBidFor,Ipo_subscriptions,Shares bid for,,-,
+QIB Total,Subscription Data - QIB,1.13 Matched,Matched,QIB_Tot,Ipo_subscriptions,Total QIB subscription,,-,
+QIB FII Shares,Subscription Data - QIB,1.13 Matched,Matched,QIB_Fiis_Nos,Ipo_subscriptions,FII portion,,-,
+QIB FII Bid,Subscription Data - QIB,1.13 Matched,Matched,QIB_Fiis_NosBidFor,Ipo_subscriptions,FII bids,,-,
+QIB MF Shares,Subscription Data - QIB,1.13 Matched,Matched,QIB_Mf_Nos,Ipo_subscriptions,Mutual fund portion,,-,
+QIB MF Bid,Subscription Data - QIB,1.13 Matched,Matched,QIB_Mf_NosBidFor,Ipo_subscriptions,MF bids,,-,
+NII Shares Offered,Subscription Data - NII,1.13 Matched,Matched,NII_Nos,Ipo_subscriptions,Shares reserved,,-,
+NII Shares Bid,Subscription Data - NII,1.13 Matched,Matched,NII_NosBidFor,Ipo_subscriptions,Shares bid for,,-,
+NII Total,Subscription Data - NII,1.13 Matched,Matched,NII_Tot,Ipo_subscriptions,Total NII subscription,,-,
+NII Corporate,Subscription Data - NII,1.13 Matched,Matched,NII_Corp_Nos/Tot,Ipo_subscriptions,Corporate portion,,-,
+NII Individual,Subscription Data - NII,1.13 Matched,Matched,NII_Indiv_Nos/Tot,Ipo_subscriptions,Individual portion,,-,
+Retail Shares Offered,Subscription Data - Retail,1.13 Matched,Matched,RII_Nos,Ipo_subscriptions,Shares reserved,,-,
+Retail Shares Bid,Subscription Data - Retail,1.13 Matched,Matched,RII_NosBidFor,Ipo_subscriptions,Shares bid for,,-,
+Retail Total,Subscription Data - Retail,1.13 Matched,Matched,RII_Tot,Ipo_subscriptions,Total retail subscription,,-,
+Retail Cutoff,Subscription Data - Retail,1.13 Matched,Matched,RII_CutOff_*,Ipo_subscriptions,Cutoff price bids,,-,
+Retail Price Bids,Subscription Data - Retail,1.13 Matched,Matched,RII_PriceBids_*,Ipo_subscriptions,Price-specific bids,,-,
+Employee Shares,Subscription Data - Employee,1.13 Matched,Matched,EMP_Nos,Ipo_subscriptions,Shares reserved,,-,
+Employee Bid,Subscription Data - Employee,1.13 Matched,Matched,EMP_NosBidFor,Ipo_subscriptions,Shares bid for,,-,
+Employee Total,Subscription Data - Employee,1.13 Matched,Matched,EMP_Tot,Ipo_subscriptions,Total employee subscription,,-,
+Total Shares Offered,Subscription Data - Overall,1.13 Matched,Matched,Total_Nos,Ipo_subscriptions,All categories,,-,
+Total Shares Bid,Subscription Data - Overall,1.13 Matched,Matched,Total_NosBidFor,Ipo_subscriptions,All bids,,-,
+Grand Total,Subscription Data - Overall,1.13 Matched,Matched,GrandTotal,Ipo_subscriptions,Overall total,,-,
+Total Equity,Subscription Data - Overall,1.13 Matched,Matched,TotalEquity,Ipo_subscriptions,Total equity,,-,
+DRHP Available,Documents,1.14 Matched,Matched,DP,Ipodetails_2,Flag (Y/N),,-,
+Draft Prospectus PDF,Documents,1.14 Matched,Matched,Dp<ipocode>.pdf,Draft Prospectus,PDF document,,-,
+GMP (Grey Market Premium),Market Data,2.1 Missing - Original,Missing,,,"Current GMP in rupees",Critical,No,Need external source
+GMP Updated Timestamp,Market Data,2.1 Missing - Original,Missing,,,"When GMP was last updated",Critical,No,Need external source
+GMP Trend Data,Market Data,2.1 Missing - Original,Missing,,,"Historical GMP data points",Critical,No,Need external source
+Current Share Price,Market Data,2.1 Missing - Original,Missing,,,"Latest trading price",Important,No,Need BSE/NSE API
+Price Change,Market Data,2.1 Missing - Original,Missing,,,"Price change amount",Important,No,Need BSE/NSE API
+Price Change Percent,Market Data,2.1 Missing - Original,Missing,,,"Price change %",Important,No,Need BSE/NSE API
+First Day High,Market Data,2.1 Missing - Original,Missing,,,"Highest price on listing day",Important,No,Need BSE/NSE API
+First Day Low,Market Data,2.1 Missing - Original,Missing,,,"Lowest price on listing day",Important,No,Need BSE/NSE API
+Listing Trend Data,Market Data,2.1 Missing - Original,Missing,,,"Post-listing performance",Important,No,Need BSE/NSE API
+Closing Price,Market Data,2.1 Missing - Original,Missing,,,"Closing price on listing day",Nice to have,No,Need BSE/NSE API
+Allotment Date,Key Dates,2.2 Missing - Original,Missing,,,"When shares are allotted",Critical,No,Ask vendor
+Refund Date,Key Dates,2.2 Missing - Original,Missing,,,"When refunds processed",Important,No,Ask vendor
+Credit Date,Key Dates,2.2 Missing - Original,Missing,,,"When shares credited",Important,No,Ask vendor
+Company Address,Company Information,2.3 Missing - Original,Missing,,,"Full address",Important,No,Ask vendor
+Company Website,Company Information,2.3 Missing - Original,Missing,,,"Website URL",Important,No,Ask vendor
+Revenue,Financial Data,2.4 Missing - Original,Missing,,,"Total revenue",Critical,No,DRHP parsing
+Profit After Tax,Financial Data,2.4 Missing - Original,Missing,,,"Net profit",Critical,No,DRHP parsing
+Net Worth,Financial Data,2.4 Missing - Original,Missing,,,"Shareholder equity",Critical,No,DRHP parsing
+EPS,Financial Data,2.4 Missing - Original,Missing,,,"Earnings per share",Critical,No,DRHP parsing
+P/E Ratio (Pre-IPO),Financial Data,2.4 Missing - Original,Missing,,,"Price-to-Earnings",Critical,No,DRHP parsing
+P/E Ratio (Post-IPO),Financial Data,2.4 Missing - Original,Missing,,,"Post-IPO P/E",Important,No,DRHP parsing
+ROE,Financial Data,2.4 Missing - Original,Missing,,,"Return on Equity",Important,No,DRHP parsing
+ROCE,Financial Data,2.4 Missing - Original,Missing,,,"Return on Capital Employed",Important,No,DRHP parsing
+Debt-to-Equity Ratio,Financial Data,2.4 Missing - Original,Missing,,,"Leverage ratio",Important,No,DRHP parsing
+Total Assets,Financial Data,2.4 Missing - Original,Missing,,,"Total assets",Important,No,DRHP parsing
+Reserves & Surplus,Financial Data,2.4 Missing - Original,Missing,,,"Accumulated reserves",Nice to have,No,DRHP parsing
+Total Borrowing,Financial Data,2.4 Missing - Original,Missing,,,"Total debt",Nice to have,No,DRHP parsing
+EBITDA,Financial Data,2.4 Missing - Original,Missing,,,"Operating earnings",Nice to have,No,DRHP parsing
+RONW,Financial Data,2.4 Missing - Original,Missing,,,"Return on Net Worth",Nice to have,No,DRHP parsing
+PAT Margin,Financial Data,2.4 Missing - Original,Missing,,,"Profit margin %",Nice to have,No,DRHP parsing
+Price to Book,Financial Data,2.4 Missing - Original,Missing,,,"P/B ratio",Nice to have,No,DRHP parsing
+EBITDA Margin,Financial Data,2.4 Missing - Original,Missing,,,"Operating margin %",Nice to have,No,DRHP parsing
+Period,Financial History,2.5 Missing - Original,Missing,,,"Fiscal year label",Important,No,DRHP parsing
+Yearly Revenue,Financial History,2.5 Missing - Original,Missing,,,"Historical revenue",Important,No,DRHP parsing
+Yearly PAT,Financial History,2.5 Missing - Original,Missing,,,"Historical profit",Important,No,DRHP parsing
+Yearly Assets,Financial History,2.5 Missing - Original,Missing,,,"Historical assets",Nice to have,No,DRHP parsing
+Yearly Net Worth,Financial History,2.5 Missing - Original,Missing,,,"Historical equity",Nice to have,No,DRHP parsing
+Issue Size (Text),Issue Structure Details,2.6 Missing - Original,Missing,,,"Formatted issue size",Important,No,Can format from data
+Fresh Issue Amount,Issue Structure Details,2.6 Missing - Original,Missing,,,"Fresh issue component",Important,No,Ask vendor
+Fresh Issue Shares,Issue Structure Details,2.6 Missing - Original,Missing,,,"Fresh issue shares",Important,No,Ask vendor
+OFS Amount,Issue Structure Details,2.6 Missing - Original,Missing,,,"Offer for sale amount",Important,No,Ask vendor
+OFS Shares,Issue Structure Details,2.6 Missing - Original,Missing,,,"OFS share count",Important,No,Ask vendor
+Strengths,Analysis & Research,2.7 Missing - Original,Missing,,,"Investment strengths",Critical,No,AI generated
+Risks,Analysis & Research,2.7 Missing - Original,Missing,,,"Investment risks",Critical,No,AI generated
+Verdict,Analysis & Research,2.7 Missing - Original,Missing,,,"Apply/Avoid/Neutral",Critical,No,AI generated
+FAQs,Analysis & Research,2.7 Missing - Original,Missing,,,"Q&A about IPO",Important,No,Manual
+Peer Company Names,Peer Comparison,2.8 Missing - Original,Missing,,,"Comparable companies",Important,No,DRHP parsing
+Peer P/E Ratios,Peer Comparison,2.8 Missing - Original,Missing,,,"Competitor valuations",Important,No,DRHP parsing
+Peer ROE,Peer Comparison,2.8 Missing - Original,Missing,,,"Competitor returns",Nice to have,No,DRHP parsing
+Peer Revenue,Peer Comparison,2.8 Missing - Original,Missing,,,"Competitor size",Nice to have,No,DRHP parsing
+Anchor Bid Date,Anchor Investor Details,2.9 Missing - Original,Missing,,,"Anchor book date",Important,No,Ask vendor
+Anchor Shares Offered,Anchor Investor Details,2.9 Missing - Original,Missing,,,"Anchor portion",Important,No,Ask vendor
+Anchor Amount,Anchor Investor Details,2.9 Missing - Original,Missing,,,"Total anchor investment",Important,No,Ask vendor
+Anchor Lock-in 50%,Anchor Investor Details,2.9 Missing - Original,Missing,,,"90-day lock-in",Nice to have,No,Ask vendor
+Anchor Lock-in Remaining,Anchor Investor Details,2.9 Missing - Original,Missing,,,"30-day lock-in",Nice to have,No,Ask vendor
+Category Name,Reservation Categories,2.10 Missing - Original,Missing,,,"QIB NII Retail etc.",Important,No,Ask vendor
+Allocation Percentage,Reservation Categories,2.10 Missing - Original,Missing,,,"% reserved",Important,No,Ask vendor
+Shares Offered (Category),Reservation Categories,2.10 Missing - Original,Missing,,,"Shares in category",Important,No,Ask vendor
+Max Allottees,Reservation Categories,2.10 Missing - Original,Missing,,,"Maximum allottees",Nice to have,No,Ask vendor
+Market Maker Flag,Reservation Categories,2.10 Missing - Original,Missing,,,"Is market maker",Nice to have,No,Ask vendor
+Lot Category,Market Lot Details,2.11 Missing - Original,Missing,,,"1 Lot 2 Lots etc.",Important,No,Can calculate
+Number of Lots,Market Lot Details,2.11 Missing - Original,Missing,,,"Lot count",Important,No,Can calculate
+Shares per Lot,Market Lot Details,2.11 Missing - Original,Missing,,,"Total shares",Important,No,Can calculate
+Investment Amount,Market Lot Details,2.11 Missing - Original,Missing,,,"Amount required",Important,No,Can calculate
+Expense Category,Expenses,2.12 Missing - Original,Missing,,,"Type of expense",Nice to have,No,DRHP parsing
+Expense Amount,Expenses,2.12 Missing - Original,Missing,,,"Cost",Nice to have,No,DRHP parsing
+Expense Percentage,Expenses,2.12 Missing - Original,Missing,,,"% of issue",Nice to have,No,DRHP parsing
+BSE Steps,Allotment Checking Guide,2.13 Missing - Original,Missing,,,"Instructions for BSE",Nice to have,No,Manual
+NSE Steps,Allotment Checking Guide,2.13 Missing - Original,Missing,,,"Instructions for NSE",Nice to have,No,Manual
+Registrar Steps,Allotment Checking Guide,2.13 Missing - Original,Missing,,,"Registrar instructions",Nice to have,No,Manual
+BSE/NSE/Registrar URLs,Allotment Checking Guide,2.13 Missing - Original,Missing,,,"Website links",Nice to have,No,Manual
+RHP URL,Additional Documents,2.14 Missing - Original,Missing,,,"Red Herring Prospectus",Important,No,Ask vendor
+Anchor Details URL (Original),Additional Documents,2.14 Missing - Original,Missing,,,"Anchor book document",Nice to have,No,Ask vendor
+Total Applications,Subscription Metadata,2.15 Missing - Original,Missing,,,"Number of applications",Important,No,Ask vendor
+Last Updated Timestamp,Subscription Metadata,2.15 Missing - Original,Missing,,,"Subscription update time",Important,No,Ask vendor
+Subscription History,Subscription Metadata,2.15 Missing - Original,Missing,,,"Daily breakdown",Important,No,Ask vendor
+Employee Count,Company Statistics,2.16 Missing - Original,Missing,,,"Total employees",Nice to have,No,DRHP parsing
+Projects Completed,Company Statistics,2.16 Missing - Original,Missing,,,"Completed projects",Nice to have,No,DRHP parsing
+Product Categories,Company Statistics,2.16 Missing - Original,Missing,,,"Product range",Nice to have,No,DRHP parsing
+Establishment Year,Company Statistics,2.16 Missing - Original,Missing,,,"Business start year",Nice to have,No,DRHP parsing
+Total Traded Shares,Stock Trading Data,2A.1 Missing - New,Missing,,,"Volume of shares traded",Important,No,BSE/NSE API
+Total Number of Trades,Stock Trading Data,2A.1 Missing - New,Missing,,,"Number of transactions",Nice to have,No,BSE/NSE API
+Net Turnover,Stock Trading Data,2A.1 Missing - New,Missing,,,"Turnover in Rs. Crore",Important,No,BSE/NSE API
+52 Week High Date,Stock Trading Data,2A.1 Missing - New,Missing,,,"Date of 52-week high",Nice to have,No,BSE/NSE API
+52 Week Low Date,Stock Trading Data,2A.1 Missing - New,Missing,,,"Date of 52-week low",Nice to have,No,BSE/NSE API
+Day Number,Day-wise Subscription,2A.2 Missing - New,Missing,,,"Day 1 2 3",Important,No,Web scraping
+Day Date,Day-wise Subscription,2A.2 Missing - New,Missing,,,"Date of subscription day",Important,No,Web scraping
+Day Timestamp,Day-wise Subscription,2A.2 Missing - New,Missing,,,"Data update timestamp",Nice to have,No,Web scraping
+Day QIB Subscription,Day-wise Subscription,2A.2 Missing - New,Missing,,,"QIB subscription that day",Important,No,Web scraping
+Day bNII Subscription,Day-wise Subscription,2A.2 Missing - New,Missing,,,"Big NII subscription",Important,No,Web scraping
+Day sNII Subscription,Day-wise Subscription,2A.2 Missing - New,Missing,,,"Small NII subscription",Important,No,Web scraping
+Day Retail Subscription,Day-wise Subscription,2A.2 Missing - New,Missing,,,"Retail subscription",Important,No,Web scraping
+Day Total Subscription,Day-wise Subscription,2A.2 Missing - New,Calculated,,,"Overall subscription",Important,Yes,Sum of category subscriptions
+BOA Category,Basis of Allotment,2A.3 Missing - New,Missing,,,"Category name",Important,No,BOA document parsing
+BOA Shares Offered,Basis of Allotment,2A.3 Missing - New,Missing,,,"Shares allocated",Important,No,BOA document parsing
+BOA Allotment Price,Basis of Allotment,2A.3 Missing - New,Missing,,,"Price per share",Important,No,BOA document parsing
+BOA Applications Received,Basis of Allotment,2A.3 Missing - New,Missing,,,"Number of applications",Important,No,BOA document parsing
+BOA Shares Applied,Basis of Allotment,2A.3 Missing - New,Missing,,,"Total shares bid for",Important,No,BOA document parsing
+BOA Amount Collected,Basis of Allotment,2A.3 Missing - New,Calculated,,,"Amount collected",Nice to have,Yes,Applications x Application Amount
+BOA Times Subscribed,Basis of Allotment,2A.3 Missing - New,Calculated,,,"Subscription multiple",Important,Yes,Shares Applied / Shares Offered
+BOA Shares Allotted,Basis of Allotment,2A.3 Missing - New,Missing,,,"Shares allotted",Important,No,BOA document parsing
+BOA Amount Allotted,Basis of Allotment,2A.3 Missing - New,Calculated,,,"Amount allotted",Nice to have,Yes,Allottees x Allotment Amount
+BOA Number of Allottees,Basis of Allotment,2A.3 Missing - New,Missing,,,"Successful applicants",Important,No,BOA document parsing
+BOA Allotment Ratio,Basis of Allotment,2A.3 Missing - New,Calculated,,,"1:X ratio",Important,Yes,Shares Offered / Shares Applied
+NII IPO Quota,HNI Funding Calculator,2A.4 Missing - New,Calculated,,,"Total NII quota",Nice to have,Yes,From issue structure
+Funding Period Days,HNI Funding Calculator,2A.4 Missing - New,Missing,,,"Typical funding period",Nice to have,No,External source
+Interest Rate Range,HNI Funding Calculator,2A.4 Missing - New,Missing,,,"Rate range",Nice to have,No,External source
+HNI Funding Cost Formula,HNI Funding Calculator,2A.4 Missing - New,Calculated,,,"Cost formula",Nice to have,Yes,Subscription x Interest x Days
+Cost per Share,HNI Funding Calculator,2A.4 Missing - New,Calculated,,,"Calculated cost",Nice to have,Yes,Funding Cost / Shares
+Break-even GMP,HNI Funding Calculator,2A.4 Missing - New,Calculated,,,"Minimum GMP needed",Nice to have,Yes,Cost per Share
+Day Open Price,Additional Pricing,2A.5 Missing - New,Missing,,,"Current day opening price",Important,No,BSE/NSE API
+Day High,Additional Pricing,2A.5 Missing - New,Missing,,,"Current day high",Important,No,BSE/NSE API
+Day Low,Additional Pricing,2A.5 Missing - New,Missing,,,"Current day low",Important,No,BSE/NSE API
+Previous Day Close,Additional Pricing,2A.5 Missing - New,Missing,,,"Previous day close",Important,No,BSE/NSE API
+52 Week High,Additional Pricing,2A.5 Missing - New,Missing,,,"52-week high price",Important,No,BSE/NSE API
+52 Week Low,Additional Pricing,2A.5 Missing - New,Missing,,,"52-week low price",Important,No,BSE/NSE API
+Expected Listing Price,Additional Pricing,2A.5 Missing - New,Calculated,,,"Issue Price + GMP",Important,Yes,Issue Price + GMP
+Listing Gain/Loss,Additional Pricing,2A.5 Missing - New,Calculated,,,"Listing - Issue Price",Important,Yes,Listing Price - Issue Price
+Listing Gain/Loss %,Additional Pricing,2A.5 Missing - New,Calculated,,,"Percentage gain/loss",Important,Yes,(Listing - Issue) / Issue x 100
+bNII Subscription Multiple,NII Split & Lots,2A.6 Missing - New,Missing,,,"Big NII (>Rs.10L) subscription",Important,No,Exchange data
+sNII Subscription Multiple,NII Split & Lots,2A.6 Missing - New,Missing,,,"Small NII (<Rs.10L) subscription",Important,No,Exchange data
+bNII Min Investment,NII Split & Lots,2A.6 Missing - New,Missing,,,"Rs.10L minimum (SEBI fixed)",Nice to have,No,SEBI rules
+sNII Min Investment,NII Split & Lots,2A.6 Missing - New,Missing,,,"Rs.2L-10L range (SEBI fixed)",Nice to have,No,SEBI rules
+Retail Max Lots,NII Split & Lots,2A.6 Missing - New,Calculated,,,"Max lots for retail",Nice to have,Yes,Rs.2L / Lot Value
+sHNI Min/Max Lots,NII Split & Lots,2A.6 Missing - New,Calculated,,,"sHNI lot range",Nice to have,Yes,Rs.2L-10L / Lot Value
+bHNI Min Lots,NII Split & Lots,2A.6 Missing - New,Calculated,,,"bHNI minimum lots",Nice to have,Yes,Rs.10L / Lot Value
+Market Maker Subscription,NII Split & Lots,2A.6 Missing - New,Missing,,,"Market maker sub (SME)",Nice to have,No,Exchange data
+Market Maker Shares,NII Split & Lots,2A.6 Missing - New,Missing,,,"Market maker allocation",Nice to have,No,Exchange data
+Anchor Investors % of QIBs,Anchor Investor List,2A.7 Missing - New,Calculated,,,"Anchor portion of QIB",Important,Yes,Anchor Shares / QIB Shares x 100
+Anchor Shares 30-Day Lock-in,Anchor Investor List,2A.7 Missing - New,Calculated,,,"Shares in 30-day lock-in",Nice to have,Yes,50% of anchor shares
+Anchor Shares 90-Day Lock-in,Anchor Investor List,2A.7 Missing - New,Calculated,,,"Shares in 90-day lock-in",Nice to have,Yes,50% of anchor shares
+Anchor Investor Name,Anchor Investor List,2A.7 Missing - New,Missing,,,"Individual investor name",Important,No,Anchor book PDF
+Anchor Group Entity,Anchor Investor List,2A.7 Missing - New,Missing,,,"Parent group",Nice to have,No,Anchor book PDF
+Anchor Shares Allotted (Individual),Anchor Investor List,2A.7 Missing - New,Missing,,,"Shares per investor",Important,No,Anchor book PDF
+Anchor Amount (Individual),Anchor Investor List,2A.7 Missing - New,Calculated,,,"Investment amount",Important,Yes,Shares x Issue Price
+Anchor % of Total,Anchor Investor List,2A.7 Missing - New,Calculated,,,"% of anchor allocation",Nice to have,Yes,Investor Shares / Total Anchor x 100
+Anchor % of Issue,Anchor Investor List,2A.7 Missing - New,Calculated,,,"% of total issue",Nice to have,Yes,Investor Shares / Total Issue x 100
+Final Prospectus URL,Additional Documents,2A.8 Missing - New,Missing,,,"Final prospectus link",Important,No,Manual collection
+Anchor Investor Details URL,Additional Documents,2A.8 Missing - New,Missing,,,"Anchor details link",Nice to have,No,Manual collection
+BOA URL,Additional Documents,2A.8 Missing - New,Missing,,,"Basis of Allotment link",Important,No,Manual collection
+GID URL,Additional Documents,2A.8 Missing - New,Missing,,,"General Info Document link",Nice to have,No,Manual collection
+Book Value per Share,Additional Financial Ratios,2A.9 Missing - New,Calculated,,,"Net Worth / Shares",Important,Yes,Net Worth / Total Shares
+Market Cap (at Issue),Additional Financial Ratios,2A.9 Missing - New,Calculated,,,"Issue price x shares",Important,Yes,Issue Price x Total Shares
+Market Cap (Current),Additional Financial Ratios,2A.9 Missing - New,Calculated,,,"Current price x shares",Important,Yes,Current Price x Total Shares
+IPOCODE,Internal Identifiers,3.1 Extra,Extra,IPOCODE,Multiple,AFPL's IPO code,,-,Use for mapping
+FINCODE,Internal Identifiers,3.1 Extra,Extra,FINCODE,Multiple,AFPL's Company code,,-,Use for mapping
+SRNO,Internal Identifiers,3.1 Extra,Extra,SRNO,Multiple,Serial numbers,,-,Internal use
+FLAG,Internal Identifiers,3.1 Extra,Extra,FLAG,All tables,Update flag,,-,Sync tracking
+RATING1,Ignored Rating Fields,3.2 Extra,Extra,RATING1,Ipodetails_2,Rating 1,,-,Vendor says ignore
+RATING2,Ignored Rating Fields,3.2 Extra,Extra,RATING2,Ipodetails_2,Rating 2,,-,Vendor says ignore
+RATING3,Ignored Rating Fields,3.2 Extra,Extra,RATING3,Ipodetails_2,Rating 3,,-,Vendor says ignore
+RATINGAGENCY1,Ignored Rating Fields,3.2 Extra,Extra,RATINGAGENCY1,Ipodetails_2,Rating agency 1,,-,Vendor says ignore
+RATINGAGENCY2,Ignored Rating Fields,3.2 Extra,Extra,RATINGAGENCY2,Ipodetails_2,Rating agency 2,,-,Vendor says ignore
+RATINGAGENCY3,Ignored Rating Fields,3.2 Extra,Extra,RATINGAGENCY3,Ipodetails_2,Rating agency 3,,-,Vendor says ignore
+APLN_MONEY,Payment/Application Fields,3.3 Extra,Extra,APLN_MONEY,Ipodetails_2,Application money %,,-,Could use
+ALOT_MONEY,Payment/Application Fields,3.3 Extra,Extra,ALOT_MONEY,Ipodetails_2,Allotment money %,,-,Could use
+CALL,Payment/Application Fields,3.3 Extra,Extra,CALL,Ipodetails_2,Call money %,,-,Could use
+APLN_MONEY_RS,Payment/Application Fields,3.3 Extra,Extra,APLN_MONEY_RS,Ipodetails_2,Application money Rs,,-,Could use
+ALOT_MONEY_RS,Payment/Application Fields,3.3 Extra,Extra,ALOT_MONEY_RS,Ipodetails_2,Allotment money Rs,,-,Could use
+TICKSIZE,Technical/Operational Fields,3.4 Extra,Extra,TICKSIZE,Ipodetails_2,Tick size,,-,Not needed
+NOCBCENTERS,Technical/Operational Fields,3.4 Extra,Extra,NOCBCENTERS,Ipodetails_2,Collection bank centers,,-,Not needed
+FIXEDPERC,Technical/Operational Fields,3.4 Extra,Extra,FIXEDPERC,Ipodetails_2,Fixed percentage,,-,Not needed
+BBPERC,Technical/Operational Fields,3.4 Extra,Extra,BBPERC,Ipodetails_2,Book building %,,-,Not needed
+BA,Technical/Operational Fields,3.4 Extra,Extra,BA,Ipodetails_2,Basis of allotment flag,,-,Not needed
+NIM,Technical/Operational Fields,3.4 Extra,Extra,NIM,Ipodetails_2,New issue monitor flag,,-,Not needed
+Od,Technical/Operational Fields,3.4 Extra,Extra,Od,Ipodetails_2,Unknown (OD),,-,Clarify with vendor
+Rd,Technical/Operational Fields,3.4 Extra,Extra,Rd,Ipodetails_2,Unknown (RD),,-,Clarify with vendor
+QIB Others,Detailed Subscription Sub-categories,3.5 Extra,Extra,"QIB_Other_Nos, QIB_Others_NosBidFor, QIB_Others_Tot",Ipo_subscriptions,QIB Others subcategory,,-,Could aggregate
+NII Others,Detailed Subscription Sub-categories,3.5 Extra,Extra,"NII_Other_Nos, NII_Others_NosBidFor, NII_Others_Tot",Ipo_subscriptions,NII Others subcategory,,-,Could aggregate
+Cutoff Bids,Detailed Subscription Sub-categories,3.5 Extra,Extra,"RII_CutOff_*, EMP_CutOff_*",Ipo_subscriptions,Cutoff price bids,,-,Could use for analysis
+Price Bids,Detailed Subscription Sub-categories,3.5 Extra,Extra,"RII_PriceBids_*, EMP_PriceBids_*",Ipo_subscriptions,Price-specific bids,,-,Could use for analysis

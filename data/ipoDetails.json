@@ -1,0 +1,399 @@
+[
+  {
+    "companyInfo": {
+      "companyName": "Shadowfax Technologies Ltd. IP",
+      "stockSymbol": "STI",
+      "exchange": "BSE",
+      "ipoType": "Mainboard",
+      "saleType": null,
+      "sector": "Jan 14, 2026 10:34ReplyPrice Band Kept is very Good. Fully Debt Free Status and Fresh makes it very Attractive.212. niravhapa",
+      "incorporationYear": null
+    },
+    "pricing": {
+      "priceBandLow": null,
+      "priceBandHigh": null,
+      "faceValue": null,
+      "issuePrice": null,
+      "listingPrice": null,
+      "currentPrice": null,
+      "gmp": null,
+      "priceChange": null,
+      "priceChangePercent": null,
+      "firstDayHigh": null,
+      "firstDayLow": null
+    },
+    "issueStructure": {
+      "issueSize": "118.00 to 124.00",
+      "issueSizeShares": null,
+      "lotSize": null,
+      "minInvestment": null,
+      "employeeDiscount": null,
+      "freshIssueAmount": "Jan 14, 2026 10:34ReplyPrice Band Kept is very Good. Fully Debt Free Status and Fresh makes it very Attractive.212. niravhapa",
+      "freshIssueShares": null,
+      "ofsAmount": null,
+      "ofsShares": null
+    },
+    "financialHistory": [
+      {
+        "period": "30 Sep 2025",
+        "revenue": null,
+        "totalAssets": null,
+        "netWorth": null,
+        "profitAfterTax": null,
+        "reservesAndSurplus": null,
+        "totalBorrowing": null,
+        "ebitda": null
+      }
+    ],
+    "financialRatios": {
+      "peRatioPreIPO": null,
+      "peRatioPostIPO": null,
+      "roe": null,
+      "debtToEquity": null,
+      "roce": null,
+      "patMargin": null,
+      "priceToBook": null,
+      "ronw": null,
+      "ebitdaMargin": null,
+      "eps": null
+    },
+    "subscription": {
+      "qibSubscription": null,
+      "niiSubscription": 2,
+      "retailSubscription": 15,
+      "totalSubscription": null,
+      "totalApplications": null,
+      "retailApplicationsPercent": null,
+      "bhniApplicationsPercent": null,
+      "shniApplicationsPercent": null,
+      "lastUpdated": null,
+      "history": []
+    },
+    "reservation": [
+      {
+        "categoryName": "Employee",
+        "allocationPercentage": 5,
+        "sharesOffered": null,
+        "maxAllottees": null,
+        "isMarketMaker": false
+      }
+    ],
+    "marketLots": null,
+    "anchorInvestors": {
+      "anchorBidDate": null,
+      "anchorSharesOffered": null,
+      "anchorTotalAmount": null,
+      "anchorLockIn50": null,
+      "anchorLockInRemaining": null
+    },
+    "promoterHoldings": {
+      "promoterNames": [],
+      "preIssueHolding": null,
+      "postIssueHolding": null
+    },
+    "objectives": [
+      {
+        "objectiveDescription": "Funding of capital expenditure requirements of the Company in relation to the network infrastructure",
+        "amountAllocated": 423.43
+      },
+      {
+        "objectiveDescription": "Funding of lease payments for new first mile centers, last mile centers and sort centers",
+        "amountAllocated": 138.64
+      },
+      {
+        "objectiveDescription": "Funding of branding, marketing and communication costs",
+        "amountAllocated": 88.57
+      },
+      {
+        "objectiveDescription": "Unidentified inorganic acquisitions and general corporate purposes",
+        "amountAllocated": null
+      }
+    ],
+    "expenses": null,
+    "keyDates": {
+      "biddingOpenDate": "Tue, Jan 20, 2026",
+      "biddingCloseDate": "Thu, Jan 22, 2026",
+      "allotmentDate": null,
+      "listingDate": null,
+      "refundDate": null,
+      "creditDate": "Jan 13, 2026 22:52ReplyOoening on the 20th of January2. IPOBRO   (300+ Posts)"
+    },
+    "trendData": {
+      "gmpTrend": [],
+      "listingTrend": []
+    },
+    "investmentAnalysis": {
+      "strengths": null,
+      "risks": null,
+      "verdict": null
+    },
+    "peerComparison": [
+      {
+        "peerCompanyName": "EPS Rs",
+        "peerPERatio": 0.12,
+        "peerPBRatio": null,
+        "peerROE": null,
+        "peerRevenue": null
+      },
+      {
+        "peerCompanyName": "P/E (x)",
+        "peerPERatio": 1017.96,
+        "peerPBRatio": null,
+        "peerROE": null,
+        "peerRevenue": null
+      },
+      {
+        "peerCompanyName": "Promoter Holding",
+        "peerPERatio": 19.13,
+        "peerPBRatio": null,
+        "peerROE": null,
+        "peerRevenue": null
+      },
+      {
+        "peerCompanyName": "Market Cap",
+        "peerPERatio": 7168.85,
+        "peerPBRatio": null,
+        "peerROE": null,
+        "peerRevenue": null
+      }
+    ],
+    "contact": {
+      "company": {
+        "name": "Shadowfax Technologies Ltd. IP",
+        "address": "",
+        "phone": null,
+        "email": null,
+        "website": null
+      },
+      "registrar": {
+        "name": null,
+        "address": null,
+        "phone": "04067162222",
+        "email": "shadowfax.ipo@kfintech.com",
+        "website": null
+      },
+      "leadManagers": [
+        "Kfin Technologies Ltd.",
+        "registrar"
+      ]
+    },
+    "allotmentGuide": null,
+    "documents": {
+      "drhpUrl": "https://www.shadowfax.in/investor-relations/offer-documents/shadowfax_red_herring_prospectus.pdf",
+      "rhpUrl": "https://www.shadowfax.in/investor-relations/offer-documents/shadowfax_red_herring_prospectus.pdf",
+      "anchorDetailsUrl": null,
+      "otherDocuments": []
+    },
+    "additionalInfo": {
+      "companyBackground": "Incorporated in June 2016, Shadowfax Technologies Ltd is a logistics solution provider company in India. The company offers e-commerce express parcel delivery and a suite of value-added offerings.",
+      "description": null,
+      "issueDetailText": null,
+      "reservationNote": null,
+      "faq": []
+    },
+    "_metadata": {
+      "sourceUrl": "https://www.chittorgarh.com/ipo/shadowfax-technologies-ipo/2526/",
+      "scrapedAt": "2026-01-16T05:48:42.075Z",
+      "status": "1,907.27"
+    }
+  },
+  {
+    "companyInfo": {
+      "companyName": "Digilogic Systems Ltd. IP",
+      "stockSymbol": "DSI",
+      "exchange": "BSE",
+      "ipoType": "Mainboard",
+      "saleType": null,
+      "sector": null,
+      "incorporationYear": null
+    },
+    "pricing": {
+      "priceBandLow": null,
+      "priceBandHigh": null,
+      "faceValue": null,
+      "issuePrice": null,
+      "listingPrice": null,
+      "currentPrice": null,
+      "gmp": null,
+      "priceChange": null,
+      "priceChangePercent": null,
+      "firstDayHigh": null,
+      "firstDayLow": null
+    },
+    "issueStructure": {
+      "issueSize": "98.00 to 104.00",
+      "issueSizeShares": null,
+      "lotSize": null,
+      "minInvestment": null,
+      "employeeDiscount": null,
+      "freshIssueAmount": null,
+      "freshIssueShares": null,
+      "ofsAmount": null,
+      "ofsShares": null
+    },
+    "financialHistory": [
+      {
+        "period": "30 Sep 2025",
+        "revenue": null,
+        "totalAssets": null,
+        "netWorth": null,
+        "profitAfterTax": null,
+        "reservesAndSurplus": null,
+        "totalBorrowing": null,
+        "ebitda": null
+      }
+    ],
+    "financialRatios": {
+      "peRatioPreIPO": null,
+      "peRatioPostIPO": null,
+      "roe": null,
+      "debtToEquity": null,
+      "roce": null,
+      "patMargin": null,
+      "priceToBook": null,
+      "ronw": null,
+      "ebitdaMargin": null,
+      "eps": null
+    },
+    "subscription": {
+      "qibSubscription": null,
+      "niiSubscription": null,
+      "retailSubscription": null,
+      "totalSubscription": null,
+      "totalApplications": null,
+      "retailApplicationsPercent": null,
+      "bhniApplicationsPercent": null,
+      "shniApplicationsPercent": null,
+      "lastUpdated": null,
+      "history": []
+    },
+    "reservation": null,
+    "marketLots": null,
+    "anchorInvestors": {
+      "anchorBidDate": null,
+      "anchorSharesOffered": null,
+      "anchorTotalAmount": null,
+      "anchorLockIn50": null,
+      "anchorLockInRemaining": null
+    },
+    "promoterHoldings": {
+      "promoterNames": [
+        "Promoter holding pre issue\" href=\"https://www.chittorgarh.com/keyword/promoter-holding-pre-issue/1098/\">Promoter Holding</a></span></td><td>88.50%</td><td></td></tr><tr><td><span data-component=\"keyword-popup\" data-record-id=\"131\" data-bs-initialized=\"true\"><a title=\"Market Capitalization\" href=\"https://www.chittorgarh.com/keyword/market-capitalization/131/\">Market Cap</a></span></td><td>₹<!-- -->301.10<!-- --> Cr.</td></tr></tbody></table><div class=\"mb-2 px-2\">Mr. Madhusudhan Varma Jetty”",
+        "Mrs. Radhika Varma Jetty",
+        "Mr. Shashank Varma Jetty",
+        "Mr. Hitesh Varma Jetty are the company promoters."
+      ],
+      "preIssueHolding": null,
+      "postIssueHolding": null
+    },
+    "objectives": [
+      {
+        "objectiveDescription": "Capital expenditure towards setting up of Proposed New Facility",
+        "amountAllocated": 51.74
+      },
+      {
+        "objectiveDescription": "Pre-payment/ re-payment, in part or full, of certain outstanding borrowings availed by the Company",
+        "amountAllocated": 8
+      },
+      {
+        "objectiveDescription": "General Corporate Purpose",
+        "amountAllocated": null
+      }
+    ],
+    "expenses": null,
+    "keyDates": {
+      "biddingOpenDate": "Tue, Jan 20, 2026",
+      "biddingCloseDate": "Thu, Jan 22, 2026",
+      "allotmentDate": null,
+      "listingDate": null,
+      "refundDate": null,
+      "creditDate": null
+    },
+    "trendData": {
+      "gmpTrend": [],
+      "listingTrend": []
+    },
+    "investmentAnalysis": {
+      "strengths": [
+        "Experience in delivering Defence and Aerospace Systems.",
+        "Strong industry relationships and International collaborations.",
+        "End-to-end solution capabilities.",
+        "Reusable engineering platforms for efficient delivery.",
+        "Professional and Experienced Leadership Team with Technical and Industry Expertise."
+      ],
+      "risks": null,
+      "verdict": null
+    },
+    "peerComparison": [
+      {
+        "peerCompanyName": "EPS Rs",
+        "peerPERatio": 3.65,
+        "peerPBRatio": null,
+        "peerROE": null,
+        "peerRevenue": null
+      },
+      {
+        "peerCompanyName": "P/E (x)",
+        "peerPERatio": 28.52,
+        "peerPBRatio": null,
+        "peerROE": null,
+        "peerRevenue": null
+      },
+      {
+        "peerCompanyName": "Promoter Holding",
+        "peerPERatio": 88.5,
+        "peerPBRatio": null,
+        "peerROE": null,
+        "peerRevenue": null
+      },
+      {
+        "peerCompanyName": "Market Cap",
+        "peerPERatio": 301.1,
+        "peerPBRatio": null,
+        "peerROE": null,
+        "peerRevenue": null
+      }
+    ],
+    "contact": {
+      "company": {
+        "name": "Digilogic Systems Ltd. IP",
+        "address": "",
+        "phone": null,
+        "email": null,
+        "website": null
+      },
+      "registrar": {
+        "name": null,
+        "address": null,
+        "phone": "04067162222",
+        "email": "digilogic.ipo@kfintech.com",
+        "website": null
+      },
+      "leadManagers": [
+        "Kfin Technologies Ltd.",
+        "registrar",
+        "Market Maker",
+        "Pace Stock Broking Services Private Limited"
+      ]
+    },
+    "allotmentGuide": null,
+    "documents": {
+      "drhpUrl": "https://www.bsesme.com/download/389464/SME_IPO%20InPrinciple/DRHP_DSL_17092025_20250918101146.pdf",
+      "rhpUrl": "https://digilogicsystems.com/wp-content/uploads/2026/01/RHP_Digilogic.pdf",
+      "anchorDetailsUrl": null,
+      "otherDocuments": []
+    },
+    "additionalInfo": {
+      "companyBackground": "Incorporated in 2011, Digilogic Systems Ltd. is engaged in the design, development, integration, manufacturing, supply, and support of Automated Test Equipment (ATE) systems, radar and Electronic Warfare simulators, application software, and embedded signal processing solutions for the defence and aerospace engineering sector.",
+      "description": null,
+      "issueDetailText": null,
+      "reservationNote": null,
+      "faq": []
+    },
+    "_metadata": {
+      "sourceUrl": "https://www.chittorgarh.com/ipo/digilogic-systems-ipo/2617/",
+      "scrapedAt": "2026-01-16T05:48:50.216Z",
+      "status": "81.01"
+    }
+  }
+]

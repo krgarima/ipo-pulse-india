@@ -1,0 +1,203 @@
+Category,Field Name,Data Type,Notes,Is Optional,Is Calculated
+COMPANY INFORMATION,Company Name,Text,Full legal company name,No,No
+COMPANY INFORMATION,Stock Symbol,Text,Trading symbol (2-3 chars),No,No
+COMPANY INFORMATION,Exchange,Enum,"BSE, NSE, BSE SME, NSE SME",No,No
+COMPANY INFORMATION,IPO Type,Enum,"Mainboard, SME",No,No
+COMPANY INFORMATION,IPO Status,Enum,"Upcoming, Open, Closed, Listed",No,No
+COMPANY INFORMATION,Sale Type,Text,"Book Built Issue, Fixed Price Issue, etc.",No,No
+COMPANY INFORMATION,Sector,Text,Industry/sector classification,No,No
+COMPANY INFORMATION,Incorporation Year,Number,Year company was incorporated,No,No
+PRICING & VALUATION,Price Band - Low,Decimal,Minimum price per share (₹),No,No
+PRICING & VALUATION,Price Band - High,Decimal,Maximum price per share (₹),No,No
+PRICING & VALUATION,Face Value,Decimal,Par value per share (₹),No,No
+PRICING & VALUATION,Issue Price,Decimal,Final decided price per share (₹),No,No
+PRICING & VALUATION,Listing Price,Decimal,Opening price on listing day (₹),Yes,No
+PRICING & VALUATION,Closing Price,Decimal,Closing price on listing day (₹),Yes,No
+PRICING & VALUATION,Current Share Price,Decimal,Latest trading price (₹),Yes,No
+PRICING & VALUATION,Grey Market Premium (GMP),Decimal,GMP in rupees (₹),No,No
+PRICING & VALUATION,GMP Last Updated,DateTime,When GMP was last updated,Yes,No
+PRICING & VALUATION,Price Change,Decimal,Current Price - Listing Price (₹),Yes,Yes
+PRICING & VALUATION,Price Change Percentage,Decimal,(Price Change / Listing Price) × 100 (%),Yes,Yes
+PRICING & VALUATION,First Day High,Decimal,Highest price on listing day (₹),Yes,No
+PRICING & VALUATION,First Day Low,Decimal,Lowest price on listing day (₹),Yes,No
+PRICING & VALUATION,Day Open Price,Decimal,Opening price for current day (₹),Yes,No
+PRICING & VALUATION,Day High,Decimal,Highest price for current day (₹),Yes,No
+PRICING & VALUATION,Day Low,Decimal,Lowest price for current day (₹),Yes,No
+PRICING & VALUATION,Previous Day Close,Decimal,Previous trading day close (₹),Yes,No
+PRICING & VALUATION,52 Week High,Decimal,Highest price in 52 weeks (₹),Yes,No
+PRICING & VALUATION,52 Week Low,Decimal,Lowest price in 52 weeks (₹),Yes,No
+PRICING & VALUATION,Expected Listing Price,Decimal,Issue Price + GMP (₹),Yes,Yes
+PRICING & VALUATION,Listing Gain/Loss,Decimal,Listing Price - Issue Price (₹),Yes,Yes
+PRICING & VALUATION,Listing Gain/Loss %,Decimal,((Listing Price - Issue Price) / Issue Price) × 100 (%),Yes,Yes
+STOCK TRADING DATA,Total Traded Shares,Number,Volume of shares traded,Yes,No
+STOCK TRADING DATA,Total Number of Trades,Number,Number of transactions,Yes,No
+STOCK TRADING DATA,Net Turnover,Decimal,Turnover in Rs. Crore,Yes,No
+STOCK TRADING DATA,52 Week High Date,Date,Date of 52-week high,Yes,No
+STOCK TRADING DATA,52 Week Low Date,Date,Date of 52-week low,Yes,No
+ISSUE STRUCTURE,Issue Size,Decimal,Issue Size in Shares × Issue Price (₹ Cr),No,Yes
+ISSUE STRUCTURE,Issue Size in Shares,Number,Total shares being issued,No,No
+ISSUE STRUCTURE,Lot Size,Number,Minimum shares per application,No,No
+ISSUE STRUCTURE,Minimum Investment,Decimal,Lot Size × Issue Price (₹),No,Yes
+ISSUE STRUCTURE,Employee Discount,Decimal,Discount for employees (₹),Yes,No
+ISSUE STRUCTURE,Fresh Issue Amount,Decimal,Fresh Issue Shares × Issue Price (₹ Cr),Yes,Yes
+ISSUE STRUCTURE,Fresh Issue Shares,Number,Fresh issue in number of shares,Yes,No
+ISSUE STRUCTURE,Offer for Sale (OFS) Amount,Decimal,OFS Shares × Issue Price (₹ Cr),Yes,Yes
+ISSUE STRUCTURE,Offer for Sale (OFS) Shares,Number,OFS in number of shares,Yes,No
+ISSUE STRUCTURE,Total Issue Shares,Number,Fresh Issue Shares + OFS Shares,No,Yes
+FINANCIAL HISTORY,Period,Text,Format: Year ending Mar 31 2025,No,No
+FINANCIAL HISTORY,Revenue,Decimal,Total revenue (₹ Crore),No,No
+FINANCIAL HISTORY,Total Assets,Decimal,Total assets (₹ Crore),No,No
+FINANCIAL HISTORY,Net Worth,Decimal,Shareholder equity (₹ Crore),No,No
+FINANCIAL HISTORY,Profit After Tax (PAT),Decimal,Net profit (₹ Crore),No,No
+FINANCIAL HISTORY,Reserves & Surplus,Decimal,Accumulated reserves (₹ Crore),No,No
+FINANCIAL HISTORY,Total Borrowing,Decimal,Total debt (₹ Crore),No,No
+FINANCIAL HISTORY,EBITDA,Decimal,Earnings before interest tax depreciation (₹ Crore),Yes,No
+FINANCIAL RATIOS,P/E Ratio (Pre-IPO),Decimal,Issue Price / EPS (Pre-IPO),No,Yes
+FINANCIAL RATIOS,P/E Ratio (Post-IPO),Decimal,Issue Price / EPS (Post-IPO),Yes,Yes
+FINANCIAL RATIOS,ROE (Return on Equity),Decimal,(PAT / Net Worth) × 100 (%),No,Yes
+FINANCIAL RATIOS,Debt-to-Equity Ratio,Decimal,Total Borrowing / Net Worth,No,Yes
+FINANCIAL RATIOS,ROCE,Decimal,(EBIT / Capital Employed) × 100 (%),Yes,Yes
+FINANCIAL RATIOS,PAT Margin,Decimal,(PAT / Revenue) × 100 (%),Yes,Yes
+FINANCIAL RATIOS,Price to Book Ratio,Decimal,Issue Price / (Net Worth / Total Shares),Yes,Yes
+FINANCIAL RATIOS,RONW,Decimal,(PAT / Net Worth) × 100 (%) - same as ROE,Yes,Yes
+FINANCIAL RATIOS,EBITDA Margin,Decimal,(EBITDA / Revenue) × 100 (%),Yes,Yes
+FINANCIAL RATIOS,EPS,Decimal,PAT / Total Shares Outstanding (₹),No,Yes
+FINANCIAL RATIOS,Book Value per Share,Decimal,Net Worth / Total Shares (₹),Yes,Yes
+FINANCIAL RATIOS,Market Cap (at Issue),Decimal,Issue Price × Total Shares Post-Issue (₹ Cr),Yes,Yes
+FINANCIAL RATIOS,Market Cap (Current),Decimal,Current Share Price × Total Shares Outstanding (₹ Cr),Yes,Yes
+SUBSCRIPTION DATA,QIB Subscription Multiple,Decimal,Qualified Institutional Buyer subscription (x),No,No
+SUBSCRIPTION DATA,NII Subscription Multiple,Decimal,Weighted avg of bNII & sNII based on allocation (x),No,Yes
+SUBSCRIPTION DATA,Retail Subscription Multiple,Decimal,Retail investor subscription (x),No,No
+SUBSCRIPTION DATA,Total Subscription Multiple,Decimal,Weighted avg based on category allocations (x),No,Yes
+SUBSCRIPTION DATA,Anchor Subscription Multiple,Decimal,Anchor investor subscription (x),Yes,No
+SUBSCRIPTION DATA,Market Maker Subscription Multiple,Decimal,Market maker subscription (x) - SME IPOs,Yes,No
+SUBSCRIPTION DATA,bNII Subscription Multiple,Decimal,Big NII (bids > ₹10L) subscription (x),Yes,No
+SUBSCRIPTION DATA,sNII Subscription Multiple,Decimal,Small NII (bids < ₹10L) subscription (x),Yes,No
+SUBSCRIPTION DATA,Total Applications Received,Number,Total bids received,No,No
+SUBSCRIPTION DATA,Retail Applications Percentage,Decimal,(Retail Apps / Total Apps) × 100 (%),Yes,Yes
+SUBSCRIPTION DATA,BHNI Applications Percentage,Decimal,(BHNI Apps / Total Apps) × 100 (%),Yes,Yes
+SUBSCRIPTION DATA,SHNI Applications Percentage,Decimal,(SHNI Apps / Total Apps) × 100 (%),Yes,Yes
+SUBSCRIPTION DATA,Last Updated,DateTime,When subscription data was last updated,Yes,No
+SUBSCRIPTION DATA,Subscription History,Array,Daily subscription data points,No,No
+RESERVATION CATEGORIES,Category Name,Text,"QIB, NII, Retail, Shareholder, Employee",No,No
+RESERVATION CATEGORIES,Allocation Percentage,Decimal,Share allocation (%),No,No
+RESERVATION CATEGORIES,Shares Offered,Number,Total Issue Shares × Allocation Percentage,No,Yes
+RESERVATION CATEGORIES,Max Allottees,Number,Shares Offered / Lot Size,Yes,Yes
+RESERVATION CATEGORIES,Is Market Maker,Boolean,Whether category is market maker,Yes,No
+RESERVATION CATEGORIES,bNII Min Investment,Decimal,Fixed ₹10L (SEBI regulation),No,No
+RESERVATION CATEGORIES,sNII Min Investment,Decimal,₹2L to ₹10L range (SEBI regulation),No,No
+RESERVATION CATEGORIES,Market Maker Shares,Number,Market maker allocation (SME IPOs),Yes,No
+MARKET LOT DETAILS,Lot Category,Text,"1 Lot, 2 Lots, 3 Lots, etc.",No,No
+MARKET LOT DETAILS,Number of Lots,Number,Number of lots in this category,No,No
+MARKET LOT DETAILS,Shares per Lot,Number,Lot Size × Number of Lots,No,Yes
+MARKET LOT DETAILS,Investment Amount,Decimal,Shares per Lot × Issue Price (₹),No,Yes
+MARKET LOT DETAILS,Retail Min Lots,Number,Minimum lots for retail (usually 1),No,No
+MARKET LOT DETAILS,Retail Max Lots,Number,Floor(₹2L / (Lot Size × Issue Price)),No,Yes
+MARKET LOT DETAILS,sHNI Min Lots,Number,Ceil(₹2L / (Lot Size × Issue Price)),No,Yes
+MARKET LOT DETAILS,sHNI Max Lots,Number,Floor(₹10L / (Lot Size × Issue Price)),No,Yes
+MARKET LOT DETAILS,bHNI Min Lots,Number,Ceil(₹10L / (Lot Size × Issue Price)),No,Yes
+ANCHOR INVESTOR,Anchor Bid Date,Date,Date of anchor book building,Yes,No
+ANCHOR INVESTOR,Anchor Shares Offered,Number,60% of QIB Shares (up to 60% can be allocated),Yes,Yes
+ANCHOR INVESTOR,Anchor Total Amount,Decimal,Anchor Shares Offered × Issue Price (₹ Cr),Yes,Yes
+ANCHOR INVESTOR,Anchor Lock-in 50%,Text,Lock-in period for 50% of shares (typically 90 days),Yes,No
+ANCHOR INVESTOR,Anchor Lock-in Remaining,Text,Lock-in period for remaining shares (typically 30 days),Yes,No
+ANCHOR INVESTOR,Anchor Investors as % of QIBs,Decimal,(Anchor Shares / QIB Shares) × 100 (%),Yes,Yes
+ANCHOR INVESTOR,Anchor Shares 30-Day Lock-in,Number,50% of Anchor Shares Allotted,Yes,Yes
+ANCHOR INVESTOR,Anchor Shares 90-Day Lock-in,Number,50% of Anchor Shares Allotted,Yes,Yes
+ANCHOR INVESTOR,Anchor Investor List,Array,Individual investor details array,Yes,No
+ANCHOR INVESTOR LIST,Anchor Investor Name,Text,Name of anchor investor,No,No
+ANCHOR INVESTOR LIST,Anchor Group Entity,Text,"Parent group (e.g., HDFC, 360 ONE)",Yes,No
+ANCHOR INVESTOR LIST,Anchor Shares Allotted,Number,Shares allotted,No,No
+ANCHOR INVESTOR LIST,Anchor Amount,Decimal,Anchor Shares Allotted × Issue Price (₹ Cr),No,Yes
+ANCHOR INVESTOR LIST,Anchor Percentage of Total,Decimal,(Investor Shares / Total Anchor Shares) × 100 (%),No,Yes
+ANCHOR INVESTOR LIST,Anchor Percentage of Issue,Decimal,(Investor Shares / Total Issue Shares) × 100 (%),No,Yes
+PROMOTER HOLDINGS,Promoter Names,Array,List of promoter names,No,No
+PROMOTER HOLDINGS,Pre-Issue Holding,Decimal,Promoter ownership before IPO (%),No,No
+PROMOTER HOLDINGS,Post-Issue Holding,Decimal,(Pre-Issue Shares / Post-Issue Total Shares) × 100 (%),No,Yes
+IPO OBJECTIVES,Objective Description,Text,What the funds will be used for,No,No
+IPO OBJECTIVES,Amount Allocated,Decimal,Amount allocated to this objective (₹ Crore),No,No
+IPO EXPENSES,Expense Category,Text,"Brokerage, Legal, Printing, etc.",No,No
+IPO EXPENSES,Expense Amount,Decimal,Expense amount (₹ Crore),Yes,No
+IPO EXPENSES,Expense Percentage,Decimal,(Expense Amount / Issue Size) × 100 (%),Yes,Yes
+KEY DATES,Bidding Open Date,Date,When IPO opens for bidding,No,No
+KEY DATES,Bidding Close Date,Date,When IPO closes for bidding,No,No
+KEY DATES,Allotment Date,Date,When shares are allotted,No,No
+KEY DATES,Listing Date,Date,When shares start trading,No,No
+KEY DATES,Refund Date,Date,When refunds are processed,Yes,No
+KEY DATES,Credit Date,Date,When shares are credited,Yes,No
+TREND DATA,GMP Trend Points,Array,"Historical GMP data: [{date, value}]",No,No
+TREND DATA,Listing Trend Points,Array,"Post-listing trend: [{date, value, projected}]",Yes,No
+INVESTMENT ANALYSIS,Strengths,Array,List of investment strengths,No,No
+INVESTMENT ANALYSIS,Risks,Array,List of investment risks,No,No
+INVESTMENT ANALYSIS,Investment Verdict,Enum,"Apply, Avoid, Neutral",No,No
+PEER COMPARISON,Peer Company Name,Text,Name of comparable company,No,No
+PEER COMPARISON,Peer P/E Ratio,Decimal,Peer company P/E ratio,No,No
+PEER COMPARISON,Peer P/B Ratio,Decimal,Peer company Price-to-Book ratio,Yes,No
+PEER COMPARISON,Peer ROE,Decimal,Peer company ROE (%),Yes,No
+PEER COMPARISON,Peer Revenue,Text,Peer company revenue,Yes,No
+DAY-WISE SUBSCRIPTION,Day Number,Number,"Day 1, 2, 3",No,No
+DAY-WISE SUBSCRIPTION,Day Date,Date,Date of the day,No,No
+DAY-WISE SUBSCRIPTION,Day Timestamp,DateTime,Timestamp of data update,Yes,No
+DAY-WISE SUBSCRIPTION,Day QIB Subscription,Decimal,QIB (Ex Anchor) subscription that day (x),No,No
+DAY-WISE SUBSCRIPTION,Day bNII Subscription,Decimal,Big NII subscription that day (x),No,No
+DAY-WISE SUBSCRIPTION,Day sNII Subscription,Decimal,Small NII subscription that day (x),No,No
+DAY-WISE SUBSCRIPTION,Day Retail Subscription,Decimal,Retail subscription that day (x),No,No
+DAY-WISE SUBSCRIPTION,Day Total Subscription,Decimal,Weighted avg of category subscriptions that day (x),No,Yes
+BASIS OF ALLOTMENT,BOA Category,Text,"QIB Ex Anchor, Anchor, bNII, sNII, Retail",No,No
+BASIS OF ALLOTMENT,BOA Shares Offered,Number,Shares allocated to category,No,No
+BASIS OF ALLOTMENT,BOA Allotment Price,Decimal,Price per share (₹),No,No
+BASIS OF ALLOTMENT,BOA Applications Received,Number,Number of applications,No,No
+BASIS OF ALLOTMENT,BOA Shares Applied,Number,Total shares bid for,No,No
+BASIS OF ALLOTMENT,BOA Amount Collected,Decimal,BOA Shares Applied × BOA Allotment Price (₹ Cr),No,Yes
+BASIS OF ALLOTMENT,BOA Times Subscribed,Decimal,BOA Shares Applied / BOA Shares Offered (x),No,Yes
+BASIS OF ALLOTMENT,BOA Shares Allotted,Number,Shares actually allotted,No,No
+BASIS OF ALLOTMENT,BOA Amount Allotted,Decimal,BOA Shares Allotted × BOA Allotment Price (₹ Cr),No,Yes
+BASIS OF ALLOTMENT,BOA Number of Allottees,Number,Successful applicants count,No,No
+BASIS OF ALLOTMENT,BOA Allotment Ratio,Text,"1 lot per X applications (e.g., 1:5)",No,Yes
+HNI FUNDING CALCULATOR,NII IPO Quota,Decimal,Issue Size × NII Allocation % (₹ Cr),No,Yes
+HNI FUNDING CALCULATOR,Funding Period Days,Number,Typical funding period (7 days),No,No
+HNI FUNDING CALCULATOR,Interest Rate Range,Text,"e.g., 7% - 12%",No,No
+HNI FUNDING CALCULATOR,HNI Funding Cost Formula,Text,Issue Price × NII Subscription × (Rate/100) × (Days/365),No,Yes
+HNI FUNDING CALCULATOR,Cost per Share (at rate),Decimal,Issue Price × Subscription × Rate × Days / 365 (₹),Yes,Yes
+HNI FUNDING CALCULATOR,Break-even GMP,Decimal,Minimum GMP needed to cover funding cost (₹),Yes,Yes
+COMPANY CONTACT,Company Name,Text,Legal entity name,No,No
+COMPANY CONTACT,Company Address,Text,Full address,No,No
+COMPANY CONTACT,Company Phone,Text,Contact number,No,No
+COMPANY CONTACT,Company Email,Text,Email address,No,No
+COMPANY CONTACT,Company Website,Text,Website URL,No,No
+REGISTRAR CONTACT,Registrar Name,Text,Name of registrar,No,No
+REGISTRAR CONTACT,Registrar Address,Text,Full address,No,No
+REGISTRAR CONTACT,Registrar Phone,Text,Contact number,No,No
+REGISTRAR CONTACT,Registrar Email,Text,Email address,No,No
+REGISTRAR CONTACT,Registrar Website,Text,Website URL,No,No
+LEAD MANAGER,Lead Manager Names,Array,List of lead manager names,No,No
+ALLOTMENT GUIDE,BSE Steps,Array,Numbered instructions for BSE,No,No
+ALLOTMENT GUIDE,BSE URL,Text,BSE website link,No,No
+ALLOTMENT GUIDE,NSE Steps,Array,Numbered instructions for NSE,No,No
+ALLOTMENT GUIDE,NSE URL,Text,NSE website link,No,No
+ALLOTMENT GUIDE,Registrar Steps,Array,Numbered instructions for registrar,No,No
+ALLOTMENT GUIDE,Registrar URL,Text,Registrar website link,No,No
+ALLOTMENT GUIDE,IPOji Steps,Array,Numbered instructions for IPOji,Yes,No
+ALLOTMENT GUIDE,IPOji URL,Text,IPOji website link,Yes,No
+DOCUMENTS,DRHP URL,Text,Detailed Red Herring Prospectus link,Yes,No
+DOCUMENTS,RHP URL,Text,Red Herring Prospectus link,Yes,No
+DOCUMENTS,Anchor Details URL,Text,Anchor book details document link,Yes,No
+DOCUMENTS,Final Prospectus URL,Text,Final prospectus document link,Yes,No
+DOCUMENTS,Anchor Investor Details URL,Text,Anchor investor details link,Yes,No
+DOCUMENTS,BOA URL,Text,Basis of Allotment document link,Yes,No
+DOCUMENTS,GID URL,Text,General Information Document link,Yes,No
+ADDITIONAL INFO,Company Background,Text,Company history and overview,No,No
+ADDITIONAL INFO,Description,Text,IPO description/summary,No,No
+ADDITIONAL INFO,Issue Detail Text,Text,Detailed information about the issue,Yes,No
+ADDITIONAL INFO,Reservation Note,Text,Special reservation information,Yes,No
+ADDITIONAL INFO,FAQ,Array,"Q&A pairs: [{question, answer}]",Yes,No
+COMPANY STATISTICS,Employee Count,Number,Total number of employees,Yes,No
+COMPANY STATISTICS,Projects Completed,Number,Number of completed projects,Yes,No
+COMPANY STATISTICS,Product Categories,Number,Number of product categories,Yes,No
+COMPANY STATISTICS,Establishment Year,Number,Year business was established,Yes,No
+COMPANY OPERATIONAL,Mines Operational,Number,Total operational mines,Yes,No
+COMPANY OPERATIONAL,Mines Underground,Number,Number of underground mines,Yes,No
+COMPANY OPERATIONAL,Mines Opencast,Number,Number of opencast mines,Yes,No
+COMPANY OPERATIONAL,Mines Mixed,Number,Number of mixed mines,Yes,No
+COMPANY OPERATIONAL,Coal Reserves,Text,Total coal reserves description,Yes,No
+COMPANY OPERATIONAL,Market Share,Decimal,Company's market share percentage,Yes,No

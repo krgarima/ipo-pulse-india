@@ -1,1852 +1,338 @@
 [
   {
-    "id": "ipo-0-1768487844835",
     "companyName": "Fractal Industries Ltd. IPO",
-    "symbol": "FILI",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE SME",
-    "priceLow": 0,
-    "priceHigh": 0,
-    "issueSize": "TBD",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.835Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Fractal Industries Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Fractal Industries Ltd. IPO. Status: Jan 14, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "status": "Jan 14, 2026",
+    "filingDate": "Exchange approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/fractal-industries-ipo/2780/"
   },
   {
-    "id": "ipo-1-1768487844848",
     "companyName": "Tipco Engineering India Ltd. IPO",
-    "symbol": "TEIL",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE SME",
-    "priceLow": 0,
-    "priceHigh": 0,
-    "issueSize": "TBD",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Tipco Engineering India Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Tipco Engineering India Ltd. IPO. Status: Jan 14, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "status": "Jan 14, 2026",
+    "filingDate": "Exchange approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/tipco-engineering-ipo/2733/"
   },
   {
-    "id": "ipo-2-1768487844848",
     "companyName": "Rajnandini Fashion India Ltd. IPO",
-    "symbol": "RFIL",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE SME",
-    "priceLow": 0,
-    "priceHigh": 0,
-    "issueSize": "TBD",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Rajnandini Fashion India Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Rajnandini Fashion India Ltd. IPO. Status: Jan 14, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "status": "Jan 14, 2026",
+    "filingDate": "Exchange approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/rajnandini-fashion-india-ipo/2729/"
   },
   {
-    "id": "ipo-3-1768487844848",
     "companyName": "Msafe Equipments Ltd. IPO",
-    "symbol": "MELI",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE SME",
-    "priceLow": 0,
-    "priceHigh": 0,
-    "issueSize": "TBD",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Msafe Equipments Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Msafe Equipments Ltd. IPO. Status: Jan 14, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "status": "Jan 14, 2026",
+    "filingDate": "Exchange approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/msafe-equipments-ipo/2600/"
   },
   {
-    "id": "ipo-4-1768487844848",
     "companyName": "Rodec Pharma Ltd. IPO",
-    "symbol": "RPLI",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE, NSE",
-    "priceLow": 0,
-    "priceHigh": 0,
-    "issueSize": "TBD",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Rodec Pharma Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Rodec Pharma Ltd. IPO. Status: Jan 11, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "status": "Jan 11, 2026",
+    "filingDate": "SEBI approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/rodec-pharma-ipo/2852/"
   },
   {
-    "id": "ipo-5-1768487844848",
     "companyName": "Sobo Films Holdings Ltd. IPO",
-    "symbol": "SFHL",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE SME",
-    "priceLow": 0,
-    "priceHigh": 0,
-    "issueSize": "TBD",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Sobo Films Holdings Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Sobo Films Holdings Ltd. IPO. Status: Jan 09, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "status": "Jan 09, 2026",
+    "filingDate": "Exchange approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/sobo-films-holdings-ipo/2717/"
   },
   {
-    "id": "ipo-6-1768487844848",
     "companyName": "Shreedhar Spinners Ltd. IPO",
-    "symbol": "SSLI",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "NSE SME",
-    "priceLow": 0,
-    "priceHigh": 0,
-    "issueSize": "TBD",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Shreedhar Spinners Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Shreedhar Spinners Ltd. IPO. Status: Jan 09, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "status": "Jan 09, 2026",
+    "filingDate": "Filed with Exchange",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/shreedhar-spinners-ipo/2851/"
   },
   {
-    "id": "ipo-7-1768487844848",
     "companyName": "Aastha Spintex Ltd. IPO",
-    "symbol": "ASLI",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE, NSE",
-    "priceLow": 0,
-    "priceHigh": 0,
+    "status": "Jan 09, 2026",
+    "filingDate": "SEBI approval received",
     "issueSize": "160.00",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Aastha Spintex Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Aastha Spintex Ltd. IPO. Status: Jan 09, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "detailUrl": "https://www.chittorgarh.com/ipo/aastha-spintex-ipo/2678/"
   },
   {
-    "id": "ipo-8-1768487844848",
     "companyName": "Elfin Agro India Ltd IPO",
-    "symbol": "EAIL",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE SME",
-    "priceLow": 0,
-    "priceHigh": 0,
+    "status": "Jan 08, 2026",
+    "filingDate": "Exchange approval received",
     "issueSize": "23.77",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Elfin Agro India Ltd IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Elfin Agro India Ltd IPO. Status: Jan 08, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "detailUrl": "https://www.chittorgarh.com/ipo/elfin-agro-india-ipo/2696/"
   },
   {
-    "id": "ipo-9-1768487844848",
     "companyName": "Kanishk Aluminium India Ltd. IPO",
-    "symbol": "KAIL",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE SME",
-    "priceLow": 0,
-    "priceHigh": 0,
-    "issueSize": "TBD",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Kanishk Aluminium India Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Kanishk Aluminium India Ltd. IPO. Status: Jan 08, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "status": "Jan 08, 2026",
+    "filingDate": "Exchange approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/kanishk-aluminium-india-ipo/2555/"
   },
   {
-    "id": "ipo-10-1768487844848",
     "companyName": "OnEMI Technology Solutions Ltd. IPO",
-    "symbol": "OTSL",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE, NSE",
-    "priceLow": 0,
-    "priceHigh": 0,
-    "issueSize": "TBD",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "OnEMI Technology Solutions Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "OnEMI Technology Solutions Ltd. IPO. Status: Jan 08, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "status": "Jan 08, 2026",
+    "filingDate": "SEBI approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/onemi-technology-ipo/2576/"
   },
   {
-    "id": "ipo-11-1768487844848",
     "companyName": "Alcobrew Distilleries India Ltd. IPO",
-    "symbol": "ADIL",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE, NSE",
-    "priceLow": 0,
-    "priceHigh": 0,
-    "issueSize": "TBD",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Alcobrew Distilleries India Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Alcobrew Distilleries India Ltd. IPO. Status: Jan 08, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "status": "Jan 08, 2026",
+    "filingDate": "SEBI approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/alcobrew-distilleries-india-ipo/2639/"
   },
   {
-    "id": "ipo-12-1768487844848",
     "companyName": "Shree Balaji (Mala) Textiles Ltd. IPO",
-    "symbol": "SB(T",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE SME",
-    "priceLow": 0,
-    "priceHigh": 0,
-    "issueSize": "TBD",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Shree Balaji (Mala) Textiles Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Shree Balaji (Mala) Textiles Ltd. IPO. Status: Jan 07, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "status": "Jan 07, 2026",
+    "filingDate": "Exchange approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/shree-balaji-mala-ipo/2706/"
   },
   {
-    "id": "ipo-13-1768487844848",
     "companyName": "Kusumgar Ltd. IPO",
-    "symbol": "KLI",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE, NSE",
-    "priceLow": 0,
-    "priceHigh": 0,
+    "status": "Jan 07, 2026",
+    "filingDate": "SEBI approval received",
     "issueSize": "650.00",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Kusumgar Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Kusumgar Ltd. IPO. Status: Jan 07, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "detailUrl": "https://www.chittorgarh.com/ipo/kusumgar-ipo/2670/"
   },
   {
-    "id": "ipo-14-1768487844848",
     "companyName": "Ajwa Projects Ltd. IPO",
-    "symbol": "APLI",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE SME",
-    "priceLow": 0,
-    "priceHigh": 0,
-    "issueSize": "TBD",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Ajwa Projects Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Ajwa Projects Ltd. IPO. Status: Jan 06, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "status": "Jan 06, 2026",
+    "filingDate": "Exchange approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/ajwa-projects-ipo/2761/"
   },
   {
-    "id": "ipo-15-1768487844848",
     "companyName": "PAN HR Solutions Ltd. IPO",
-    "symbol": "PHSL",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE SME",
-    "priceLow": 0,
-    "priceHigh": 0,
-    "issueSize": "TBD",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "PAN HR Solutions Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "PAN HR Solutions Ltd. IPO. Status: Jan 06, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "status": "Jan 06, 2026",
+    "filingDate": "Exchange approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/pan-hr-solutions-ipo/2759/"
   },
   {
-    "id": "ipo-16-1768487844848",
     "companyName": "Jain International Power Ltd. IPO",
-    "symbol": "JIPL",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE SME",
-    "priceLow": 0,
-    "priceHigh": 0,
+    "status": "Jan 06, 2026",
+    "filingDate": "Exchange approval received",
     "issueSize": "70.00",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Jain International Power Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Jain International Power Ltd. IPO. Status: Jan 06, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "detailUrl": "https://www.chittorgarh.com/ipo/jain-international-power-ipo/2722/"
   },
   {
-    "id": "ipo-17-1768487844848",
     "companyName": "Shivchem Agro Ltd. IPO",
-    "symbol": "SALI",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE SME",
-    "priceLow": 0,
-    "priceHigh": 0,
-    "issueSize": "TBD",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Shivchem Agro Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Shivchem Agro Ltd. IPO. Status: Jan 06, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "status": "Jan 06, 2026",
+    "filingDate": "Exchange approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/shivchem-agro-ipo/2695/"
   },
   {
-    "id": "ipo-18-1768487844848",
     "companyName": "Segmental Infrastructure Development Ltd. IPO",
-    "symbol": "SIDL",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE SME",
-    "priceLow": 0,
-    "priceHigh": 0,
-    "issueSize": "TBD",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Segmental Infrastructure Development Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Segmental Infrastructure Development Ltd. IPO. Status: Jan 06, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "status": "Jan 06, 2026",
+    "filingDate": "Exchange approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/segmental-infrastructure-ipo/2705/"
   },
   {
-    "id": "ipo-19-1768487844848",
     "companyName": "Vama Wovenfab Ltd. IPO",
-    "symbol": "VWLI",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE SME",
-    "priceLow": 0,
-    "priceHigh": 0,
-    "issueSize": "TBD",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Vama Wovenfab Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Vama Wovenfab Ltd. IPO. Status: Jan 06, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "status": "Jan 06, 2026",
+    "filingDate": "Exchange approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/vama-wovenfab-ipo/2709/"
   },
   {
-    "id": "ipo-20-1768487844848",
     "companyName": "M R Maniveni Foods Ltd. IPO",
-    "symbol": "MRMF",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE SME",
-    "priceLow": 0,
-    "priceHigh": 0,
-    "issueSize": "TBD",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "M R Maniveni Foods Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "M R Maniveni Foods Ltd. IPO. Status: Jan 06, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "status": "Jan 06, 2026",
+    "filingDate": "Exchange approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/m-r-maniveni-ipo/2627/"
   },
   {
-    "id": "ipo-21-1768487844848",
     "companyName": "Hindustan Laboratories Ltd. IPO",
-    "symbol": "HLLI",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE, NSE",
-    "priceLow": 0,
-    "priceHigh": 0,
-    "issueSize": "TBD",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Hindustan Laboratories Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Hindustan Laboratories Ltd. IPO. Status: Jan 03, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "status": "Jan 03, 2026",
+    "filingDate": "Filed with SEBI",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/hindustan-laboratories-ipo/2850/"
   },
   {
-    "id": "ipo-22-1768487844848",
     "companyName": "Chartered Speed Ltd. IPO",
-    "symbol": "CSLI",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE, NSE",
-    "priceLow": 0,
-    "priceHigh": 0,
+    "status": "Jan 02, 2026",
+    "filingDate": "SEBI approval received",
     "issueSize": "855.00",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Chartered Speed Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Chartered Speed Ltd. IPO. Status: Jan 02, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "detailUrl": "https://www.chittorgarh.com/ipo/chartered-speed-ipo/2596/"
   },
   {
-    "id": "ipo-23-1768487844848",
     "companyName": "VK Tyre India Ltd. IPO",
-    "symbol": "VTIL",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE SME",
-    "priceLow": 0,
-    "priceHigh": 0,
-    "issueSize": "TBD",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "VK Tyre India Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "VK Tyre India Ltd. IPO. Status: Jan 01, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "status": "Jan 01, 2026",
+    "filingDate": "Exchange approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/vk-tyre-ipo/2770/"
   },
   {
-    "id": "ipo-24-1768487844848",
     "companyName": "Highness Microelectronics Ltd. IPO",
-    "symbol": "HMLI",
-    "type": "Mainboard",
-    "status": "Upcoming",
-    "exchange": "BSE",
-    "saleType": "Book Built Issue",
-    "priceBand": "BSE SME",
-    "priceLow": 0,
-    "priceHigh": 0,
-    "issueSize": "TBD",
-    "issueSizeShares": 0,
-    "lotSize": 1,
-    "faceValue": 10,
-    "dates": {
-      "openDate": "TBD",
-      "closeDate": "TBD",
-      "allotmentDate": "TBD",
-      "listingDate": "TBD"
-    },
-    "gmp": 0,
-    "gmpUpdated": "2026-01-15T14:37:24.848Z",
-    "gmpTrend": [],
-    "marketLots": [],
-    "reservation": [],
-    "financialHistory": [],
-    "kpis": [],
-    "promoters": {
-      "names": [],
-      "holdings": {
-        "preIssue": "TBD",
-        "postIssue": "TBD"
-      }
-    },
-    "objectives": [],
-    "subscription": {
-      "current": [],
-      "history": [],
-      "total": 0
-    },
-    "contact": {
-      "company": {
-        "name": "Highness Microelectronics Ltd. IPO",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      },
-      "registrar": {
-        "name": "TBD",
-        "address": "TBD",
-        "phone": "TBD",
-        "email": "TBD",
-        "website": "TBD"
-      }
-    },
-    "sector": "TBD",
-    "description": "Highness Microelectronics Ltd. IPO. Status: Jan 01, 2026.",
-    "strengths": [],
-    "risks": [],
-    "verdict": "Neutral",
-    "financials": {
-      "revenue": "TBD",
-      "profitAfterTax": "TBD",
-      "netWorth": "TBD",
-      "eps": "TBD",
-      "peRatioPre": "TBD",
-      "peRatioPost": "TBD",
-      "roe": "TBD"
-    },
-    "leadManager": "TBD",
-    "registrar": "TBD"
+    "status": "Jan 01, 2026",
+    "filingDate": "Exchange approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/highness-microelectronics-ipo/2768/"
+  },
+  {
+    "companyName": "CIEL HR Services Ltd. IPO",
+    "status": "Feb 14, 2025",
+    "filingDate": "SEBI approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/ciel-hr-services-ipo/2088/"
+  },
+  {
+    "companyName": "Ospyn Technologies Ltd. IPO",
+    "status": "Feb 11, 2025",
+    "filingDate": "Exchange approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/ospyn-technologies-ipo/2377/"
+  },
+  {
+    "companyName": "Radiant Innovative Manufacturing Ltd. IPO",
+    "status": "Feb 03, 2025",
+    "filingDate": "Exchange approval received",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/radiant-innovative-ipo/2240/"
+  },
+  {
+    "companyName": "Kumar Arch Tech Ltd. IPO",
+    "status": "Jan 31, 2025",
+    "filingDate": "SEBI approval received",
+    "issueSize": "740.00",
+    "detailUrl": "https://www.chittorgarh.com/ipo/kumar-arch-tech-ipo/2163/"
+  },
+  {
+    "companyName": "SMPP Ltd. IPO",
+    "status": "Jan 29, 2025",
+    "filingDate": "SEBI approval received",
+    "issueSize": "4,000.00",
+    "detailUrl": "https://www.chittorgarh.com/ipo/smpp-ipo/2114/"
+  },
+  {
+    "companyName": "Grandmaa International Ltd. IPO",
+    "status": "Jan 29, 2025",
+    "filingDate": "Filed with Exchange",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/grandmaa-international-ipo/2334/"
+  },
+  {
+    "companyName": "Kamsons Polymers Ltd. IPO",
+    "status": "Jan 23, 2025",
+    "filingDate": "Filed with Exchange",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/kamsons-polymers-ipo/2119/"
+  },
+  {
+    "companyName": "Varindera Constructions Ltd. IPO",
+    "status": "Jan 23, 2025",
+    "filingDate": "SEBI approval received",
+    "issueSize": "1,200.00",
+    "detailUrl": "https://www.chittorgarh.com/ipo/varindera-constructions-ipo/2137/"
+  },
+  {
+    "companyName": "Dasra Healthcare Ltd. IPO",
+    "status": "Dec 27, 2024",
+    "filingDate": "Filed with Exchange",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/"
+  },
+  {
+    "companyName": "Nakshatra Asset Ventures Ltd. IPO",
+    "status": "Dec 26, 2024",
+    "filingDate": "Filed with Exchange",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/nakshatra-asset-ventures-ipo/2343/"
+  },
+  {
+    "companyName": "MyPulse.IO Ltd. IPO",
+    "status": "Dec 14, 2024",
+    "filingDate": "Filed with Exchange",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/mypulseio-ipo/2370/"
+  },
+  {
+    "companyName": "Amrut Dredging   Shipping Ltd. IPO",
+    "status": "Nov 21, 2024",
+    "filingDate": "Filed with Exchange",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/amrut-dredging-and-shipping-ipo/2349/"
+  },
+  {
+    "companyName": "Inductus Ltd. IPO",
+    "status": "Nov 06, 2024",
+    "filingDate": "Filed with Exchange",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/inductus-ipo/2226/"
+  },
+  {
+    "companyName": "Createroi Financial Consultancy Ltd. IPO",
+    "status": "Nov 04, 2024",
+    "filingDate": "Filed with Exchange",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/createroi-financial-ipo/2228/"
+  },
+  {
+    "companyName": "Skill Tree Consulting Ltd. IPO",
+    "status": "Oct 24, 2024",
+    "filingDate": "Filed with Exchange",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/skill-tree-consulting-ipo/2354/"
+  },
+  {
+    "companyName": "Durgadevi Raiment Ltd. IPO",
+    "status": "Oct 08, 2024",
+    "filingDate": "Filed with Exchange",
+    "issueSize": "12.00",
+    "detailUrl": "https://www.chittorgarh.com/ipo/durgadevi-raiment-ipo/2358/"
+  },
+  {
+    "companyName": "Amster Labs Ltd. IPO",
+    "status": "Sep 30, 2024",
+    "filingDate": "Filed with Exchange",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/amster-labs-ipo/2378/"
+  },
+  {
+    "companyName": "Wildnet Technologies Ltd. IPO",
+    "status": "Sep 04, 2024",
+    "filingDate": "Filed with Exchange",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/wildnet-technologies-ipo/2376/"
+  },
+  {
+    "companyName": "Eureka Conveyor Beltings Ltd. IPO",
+    "status": "Sep 02, 2024",
+    "filingDate": "Filed with Exchange",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/eureka-conveyor-ipo/2385/"
+  },
+  {
+    "companyName": "Locksworth Infrastructure Ltd. IPO",
+    "status": "Aug 21, 2024",
+    "filingDate": "Filed with Exchange",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/locksworth-infrastructure-ipo/2387/"
+  },
+  {
+    "companyName": "Quanto Agroworld Ltd. IPO",
+    "status": "Aug 17, 2024",
+    "filingDate": "Filed with Exchange",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/quanto-agroworld-ipo/2390/"
+  },
+  {
+    "companyName": "Raviraj Process Controls Ltd. IPO",
+    "status": "Jul 23, 2024",
+    "filingDate": "Filed with Exchange",
+    "issueSize": "",
+    "detailUrl": "https://www.chittorgarh.com/ipo/raviraj-process-controls-ipo/2384/"
+  },
+  {
+    "companyName": "Park Smart Solutions Ltd. IPO",
+    "status": "Jul 20, 2024",
+    "filingDate": "Filed with Exchange",
+    "issueSize": "7.56",
+    "detailUrl": "https://www.chittorgarh.com/ipo/park-smart-ipo/2383/"
   }
 ]
