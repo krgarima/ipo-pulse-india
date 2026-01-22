@@ -1,0 +1,591 @@
+{
+  "ipos": {
+    "id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+    "slug": "shadowfax-technologies-ipo",
+    "source_url": "https://www.chittorgarh.com/ipo/shadowfax-technologies-ipo/2526/",
+    "type": "SME",
+    "status": "OPEN",
+    "issue_type": "BookbuildingIPO",
+    "sale_type": "Fresh Capital & OFS",
+    "exchange": "BSE, NSE",
+    "company_name": "Shadowfax Technologies Ltd.",
+    "stock_symbol": null,
+    "sector": null,
+    "incorporation_year": 2016,
+    "company_description": "Incorporated in June 2016, Shadowfax Technologies Ltd is a logistics solution provider company in India. The company offers e-commerce express parcel delivery and a suite of value-added offerings. Its service offerings include e-commerce and D2C delivery, hyperlocal & quick commerce within hours or same day, and SMS & personal courier services through Shadowfax's Flash app. The company's nationwide logistics network includes 4,299 touchpoints across first- and last-mile centres and sort centres as of September 30, 2025, serving 14,758 pin codes. It is supported by over 3.50 million sq ft of operational space, including 53 sort centres covering 1.80 million sq ft, for shipment consolidation, sorting, and dispatch. The company leases its logistics facilities and linehaul, owning automation and machinery for control. It operates a dedicated fleet of over 3,000 trucks daily as part of its asset-light linehaul network. As of September 30, 2025, the company's platform had 205,864 Average Quarterly Unique Transacting Delivery Partners. The company's clients include Meesho, Flipkart, Myntra, Swiggy, Bigbasket, Zepto, Nykaa, Blinkit, Kartrocket, Zomato, Uber, Pincode, Purplle, Licious, ONDC, Magicpin, among others. This makes them the only large-scale provider for last-mile and end-to-end e-commerce delivery, as well as quick commerce, food delivery, and hyperlocal services. By September 30, 2025, the company's e-commerce logistics network spanned 14,758 pin codes throughout India. As of September 30, 2025, the company had 4,472 permanent employees and 17,182 contract workers.",
+    "logo_url": null,
+    "face_value": 10,
+    "price_band_low": 118,
+    "price_band_high": 124,
+    "issue_price": null,
+    "listing_price": null,
+    "closing_price_day1": null,
+    "first_day_high": null,
+    "first_day_low": null,
+    "current_price": null,
+    "price_52_week_high": null,
+    "price_52_week_low": null,
+    "price_52_week_high_date": null,
+    "price_52_week_low_date": null,
+    "total_issue_shares": 153812096,
+    "total_issue_amount": 1907.27,
+    "fresh_issue_shares": 80645161,
+    "fresh_issue_amount": 1000,
+    "ofs_shares": 73166935,
+    "ofs_amount": 907,
+    "lot_size": 120,
+    "min_investment_retail": 14880,
+    "employee_discount": null,
+    "shares_pre_issue": 497488085,
+    "shares_post_issue": 578133246,
+    "open_date": "2026-01-20",
+    "close_date": "2026-01-22",
+    "allotment_date": "2026-01-23",
+    "refund_date": "2026-01-27",
+    "credit_date": "2026-01-27",
+    "listing_date": "2026-01-28",
+    "anchor_bid_date": "2026-01-19",
+    "gmp_current": null,
+    "gmp_updated_at": null,
+    "subscription_total": 0.68,
+    "subscription_qib": 0.4,
+    "subscription_nii": 0.41,
+    "subscription_bnii": 0.25,
+    "subscription_snii": 0.71,
+    "subscription_retail": 1.93,
+    "subscription_employee": 1.72,
+    "subscription_shareholder": null,
+    "subscription_market_maker": null,
+    "total_applications": 185646,
+    "subscription_updated_at": "2026-01-22T11:29:53+05:30",
+    "promoter_names": [
+      "Abhishek Bansal",
+      "Vaibhav Kh",
+      "elwal"
+    ],
+    "promoter_holding_pre": 19.13,
+    "promoter_holding_post": 80.87,
+    "pe_ratio_pre": 1017.96,
+    "pe_ratio_post": 170.39,
+    "eps_pre": 0.12,
+    "eps": 0.73,
+    "roe": null,
+    "ronw": 3.03,
+    "roce": null,
+    "pat_margin": null,
+    "ebitda_margin": 2.86,
+    "debt_to_equity": 0.21,
+    "price_to_book": 8.97,
+    "market_cap_at_issue": 7168.85,
+    "anchor_amount": 856.02,
+    "anchor_shares": 69033955,
+    "anchor_investors_pdf": null,
+    "anchor_lock_in_30_days_date": "2026-02-22",
+    "anchor_lock_in_90_days_date": "2026-04-23",
+    "market_maker_name": null,
+    "market_maker_shares": null,
+    "listing_gain_amount": null,
+    "listing_gain_percent": null,
+    "bse_code": null,
+    "nse_symbol": null,
+    "strengths": [
+      "Agile and customisable logistics services that enable faster go-to-market for clients",
+      "Largest last-mile gig-based delivery partner infrastructure",
+      "Network infrastructure serves as the backbone of our efficient and scalable delivery system",
+      "Proprietary and agile technology capabilities",
+      "Proven business model, with focus on profitability, while delivering healthy growth",
+      "Experienced management team supported by entrepreneurial founders"
+    ],
+    "risks": null,
+    "verdict": null,
+    "company_address": "3rd Floor, Shilpitha Tech Park, Sy No. 55/3 & 55/4, Outer Ring Road,  Devarabisanahalli Village, Bellandur, Varthur Hobli, Bengaluru, Karnataka, 560103",
+    "company_phone": null,
+    "company_email": "hello@shadowfax.in",
+    "company_website": "https://www.shadowfax.in/",
+    "registrar_name": "Kfin Technologies Ltd.",
+    "registrar_address": null,
+    "registrar_phone": "04067162222, 04079611000",
+    "registrar_email": "shadowfax.ipo@kfintech.com",
+    "registrar_website": "https://ipostatus.kfintech.com/",
+    "lead_managers": [
+      "ICICI Securities Ltd.",
+      "Morgan Stanley India Co.Pvt.Ltd.",
+      "JM Financial Ltd."
+    ],
+    "drhp_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/shadowfax-technologies-limited-udrhp-i_97586.html",
+    "rhp_url": "https://www.sebi.gov.in/filings/public-issues/jan-2026/shadowfax-technologies-limited-rhp_99123.html",
+    "final_prospectus_url": null,
+    "anchor_details_url": null,
+    "basis_of_allotment_url": null,
+    "raw_markdown": null,
+    "created_at": "2026-01-22T11:42:11.058Z",
+    "updated_at": "2026-01-22T11:42:11.058Z",
+    "last_crawled_at": "2026-01-22T11:42:11.058Z"
+  },
+  "ipo_financials": [
+    {
+      "id": "3effe6d4-b3eb-442c-8904-ae78bdf73c20",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "period": "30 Sep 2025",
+      "period_end_date": "2025-09-30",
+      "is_restated": true,
+      "is_consolidated": true,
+      "assets": 1453.16,
+      "revenue": 1819.8,
+      "profit_after_tax": 21.04,
+      "ebitda": 64.34,
+      "net_worth": 693.53,
+      "reserves_surplus": 281.26,
+      "total_borrowing": 147.44,
+      "debt_to_equity": 0.21,
+      "ronw": 3.03,
+      "ebitda_margin": 2.86,
+      "price_to_book": null,
+      "created_at": "2026-01-22T11:42:11.058Z"
+    },
+    {
+      "id": "24f56b97-f4e2-4cbe-85b7-c45b21893d7d",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "period": "31 Mar 2025",
+      "period_end_date": "2025-03-31",
+      "is_restated": true,
+      "is_consolidated": true,
+      "assets": 1259.26,
+      "revenue": 2514.66,
+      "profit_after_tax": 6.06,
+      "ebitda": 56.19,
+      "net_worth": 660.43,
+      "reserves_surplus": 248.16,
+      "total_borrowing": 132.23,
+      "debt_to_equity": 0.2,
+      "ronw": 0.97,
+      "ebitda_margin": 1.96,
+      "price_to_book": 8.97,
+      "created_at": "2026-01-22T11:42:11.058Z"
+    },
+    {
+      "id": "baa83c97-5df6-4855-ad40-52fcc56baecd",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "period": "31 Mar 2024",
+      "period_end_date": "2024-03-31",
+      "is_restated": true,
+      "is_consolidated": true,
+      "assets": 786.14,
+      "revenue": 1896.48,
+      "profit_after_tax": -11.88,
+      "ebitda": 11.37,
+      "net_worth": 421.78,
+      "reserves_surplus": 172.47,
+      "total_borrowing": 40.33,
+      "debt_to_equity": null,
+      "ronw": null,
+      "ebitda_margin": null,
+      "price_to_book": null,
+      "created_at": "2026-01-22T11:42:11.058Z"
+    },
+    {
+      "id": "24a1a44f-d80c-4b89-b1c6-47c8a6182367",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "period": "31 Mar 2023",
+      "period_end_date": "2023-03-31",
+      "is_restated": true,
+      "is_consolidated": true,
+      "assets": 442.73,
+      "revenue": 1422.89,
+      "profit_after_tax": -142.64,
+      "ebitda": -113.47,
+      "net_worth": 176.32,
+      "reserves_surplus": 171.2,
+      "total_borrowing": 66.69,
+      "debt_to_equity": null,
+      "ronw": null,
+      "ebitda_margin": null,
+      "price_to_book": null,
+      "created_at": "2026-01-22T11:42:11.058Z"
+    }
+  ],
+  "ipo_subscription_history": [
+    {
+      "id": "9ac99bfd-fdd8-4dec-83c9-1ae9864fd00b",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "day_number": 3,
+      "recorded_at": "2026-01-22T11:29:53+05:30",
+      "qib_subscription": 0.4,
+      "nii_subscription": 0.41,
+      "bnii_subscription": 0.25,
+      "snii_subscription": 0.71,
+      "retail_subscription": 1.93,
+      "employee_subscription": 1.72,
+      "shareholder_subscription": null,
+      "market_maker_subscription": null,
+      "total_subscription": 0.68,
+      "applications_count": 185646,
+      "qib_shares_offered": 46022638,
+      "qib_shares_bid": 18286080,
+      "nii_shares_offered": 23011319,
+      "nii_shares_bid": 9334920,
+      "bnii_shares_offered": 15340879,
+      "bnii_shares_bid": 3874080,
+      "snii_shares_offered": 7670440,
+      "snii_shares_bid": 5460840,
+      "retail_shares_offered": 15340879,
+      "retail_shares_bid": 29679720,
+      "employee_shares_offered": 403226,
+      "employee_shares_bid": 693120,
+      "shareholder_shares_offered": null,
+      "shareholder_shares_bid": null,
+      "market_maker_shares_offered": null,
+      "market_maker_shares_bid": null,
+      "total_shares_offered": 84778062,
+      "total_shares_bid": 57993840
+    }
+  ],
+  "ipo_gmp_history": [],
+  "ipo_price_history": [],
+  "ipo_anchor_investors": [],
+  "ipo_objectives": [
+    {
+      "id": "4174bb97-1962-46c4-8517-a1252df40734",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "objective": "Funding of capital expenditure requirements of the Company in relation to the network infrastructure",
+      "amount": 423.43,
+      "sort_order": 1
+    },
+    {
+      "id": "599166df-c7e0-4712-bb2a-b1266a647c8a",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "objective": "Funding of lease payments for new first mile centers, last mile centers and sort centers",
+      "amount": 138.64,
+      "sort_order": 2
+    },
+    {
+      "id": "017dd276-ecd8-4e01-a9f9-d0f399d3263f",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "objective": "Funding of branding, marketing and communication costs",
+      "amount": 88.57,
+      "sort_order": 3
+    },
+    {
+      "id": "4b77849f-a5a6-4a6a-b1a6-5ba9d01e70f5",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "objective": "Unidentified inorganic acquisitions and general corporate purposes",
+      "amount": null,
+      "sort_order": 4
+    }
+  ],
+  "ipo_reservation_categories": [
+    {
+      "id": "7107cc84-30be-4320-bf2d-dcad5b3ec8b5",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "category": "QIB",
+      "shares_offered": 115056593,
+      "percentage": 74.8,
+      "min_investment": null,
+      "max_allottees": null
+    },
+    {
+      "id": "fa66616e-ee9c-44ab-998c-db5a632b3647",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "category": "Anchor",
+      "shares_offered": 69033955,
+      "percentage": 44.88,
+      "min_investment": null,
+      "max_allottees": null
+    },
+    {
+      "id": "f18c3efe-816c-4a9b-bfe3-d6a9dba01ceb",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "category": "QIB (Ex Anchor)",
+      "shares_offered": 46022638,
+      "percentage": 29.92,
+      "min_investment": null,
+      "max_allottees": null
+    },
+    {
+      "id": "8278cd04-aaf6-479b-b0a6-13517fa73c62",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "category": "NII",
+      "shares_offered": 23011319,
+      "percentage": 14.96,
+      "min_investment": null,
+      "max_allottees": null
+    },
+    {
+      "id": "eaf00ad9-3627-4761-a1cf-6189a6718083",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "category": "bNII",
+      "shares_offered": 15340879,
+      "percentage": 9.97,
+      "min_investment": null,
+      "max_allottees": 9131
+    },
+    {
+      "id": "358a3aa8-a57a-412c-b29b-b6c766de386a",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "category": "sNII",
+      "shares_offered": 7670440,
+      "percentage": 4.99,
+      "min_investment": null,
+      "max_allottees": 4565
+    },
+    {
+      "id": "c6d0049b-92dd-48b2-a65b-e5eecfdec3d6",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "category": "Retail",
+      "shares_offered": 15340879,
+      "percentage": 9.97,
+      "min_investment": null,
+      "max_allottees": 127840
+    },
+    {
+      "id": "13d0d3b1-2a10-4d69-a957-29535a273fe6",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "category": "Employee",
+      "shares_offered": 403226,
+      "percentage": 0.26,
+      "min_investment": null,
+      "max_allottees": null
+    }
+  ],
+  "ipo_lot_categories": [
+    {
+      "id": "74a6f983-cee5-41a6-b3ab-532d089850ba",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "category": "Retail (Min)",
+      "lots": 1,
+      "shares": 120,
+      "amount": 14880
+    },
+    {
+      "id": "9af7edff-5cb4-4c4c-b154-a2cb9b3330e6",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "category": "Retail (Max)",
+      "lots": 13,
+      "shares": 1560,
+      "amount": 193440
+    },
+    {
+      "id": "d5070620-01db-4465-95d2-37798a82897f",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "category": "S-HNI (Min)",
+      "lots": 14,
+      "shares": 1680,
+      "amount": 208320
+    },
+    {
+      "id": "a26b3a8e-412d-4773-9022-534ee459c285",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "category": "S-HNI (Max)",
+      "lots": 67,
+      "shares": 8040,
+      "amount": 996960
+    },
+    {
+      "id": "dadafe7b-d65a-4ee0-91e9-235b8d02a0f9",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "category": "B-HNI (Min)",
+      "lots": 68,
+      "shares": 8160,
+      "amount": 1011840
+    }
+  ],
+  "ipo_peers": [],
+  "ipo_faqs": [
+    {
+      "id": "e4016732-1302-489a-a1fd-31fcb7b2f171",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "question": "What is the Shadowfax Technologies IPO?",
+      "answer": "Shadowfax Technologies IPO is a main-boardIPO of 15,38,12,096equity shares of the face value of ₹10 aggregating up to ₹1,907 Crores. The issue is priced at ₹118 to ₹124. The minimum order quantity is 120.\nThe IPO opens on Tue, Jan 20, 2026, and closes on Thu, Jan 22, 2026.\nKfin Technologies Ltd. is the registrar for the IPO. The shares are proposed to be listed on BSE, NSE.",
+      "sort_order": 1
+    },
+    {
+      "id": "df7e82a1-4d67-4c3c-8fe5-a83ad93e4c3e",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "question": "How to apply in Shadowfax Technologies IPO through Zerodha?",
+      "answer": "Zerodha customers can apply online in Shadowfax Technologies IPO using UPI as a payment gateway. Zerodha customers can apply in Shadowfax Technologies IPO by login into Zerodha Console (back office) and submitting an IPO application form.\nSteps to apply in Shadowfax Technologies IPO through Zerodha\n1. Visit the Zerodha website and login to Console.\n2. Go to Portfolio and click the IPOs link.\n3. Go to the 'Shadowfax Technologies IPO' row and click the 'Bid' button.\n4. Enter your UPI ID, Quantity, and Price.\n5. Submit IPO application form.\n6. Visit the UPI App (net banking or BHIM) to approve the mandate.\nVisit Zerodha IPO Application Process Review for more detail.",
+      "sort_order": 2
+    },
+    {
+      "id": "2b4dcef8-8223-433b-aa79-f4ac65870b4b",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "question": "When Shadowfax Technologies IPO will open?",
+      "answer": "The Shadowfax Technologies IPO opens on Tue, Jan 20, 2026 and closes on Thu, Jan 22, 2026.",
+      "sort_order": 3
+    },
+    {
+      "id": "227fa7c9-a03d-4fe6-b866-02abd945f0a8",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "question": "What is the lot size of Shadowfax Technologies IPO?",
+      "answer": "Shadowfax Technologies IPO lot size is 120, and the minimum amount required for application is ₹14,880.",
+      "sort_order": 4
+    },
+    {
+      "id": "be841b0c-d319-49a0-9cb3-b3c4975cb305",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "question": "How to apply for Shadowfax Technologies IPO?",
+      "answer": "You can apply in Shadowfax Technologies IPO online using either UPI or ASBA as a payment method. ASBA IPO application is available in the net banking of your bank account. UPI IPO Application is offered by brokers who don't offer banking services. Read more detail about applying IPO online through Zerodha, Upstox, 5Paisa, Nuvama, HDFC Bank, and SBI Bank.",
+      "sort_order": 5
+    },
+    {
+      "id": "8fc05e40-6a7a-4d6b-8c20-94115a04212d",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "question": "When is Shadowfax Technologies IPO allotment?",
+      "answer": "The finalization of Basis of Allotment for Shadowfax Technologies IPO will be done on Friday, January 23, 2026, and the allotted shares will be credited to your demat account by Tue, Jan 27, 2026. Check the Shadowfax Technologies IPO allotment status.",
+      "sort_order": 6
+    },
+    {
+      "id": "5b38d40d-6dcb-499a-9497-4b4ac43ac469",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "question": "When is Shadowfax Technologies IPO listing date ?",
+      "answer": "The Shadowfax Technologies IPO listing date is not yet announced. The tentative date of listing is Wed, Jan 28, 2026.\nQuick Links\n- IPO Book for Investors\n- SME IPO Book for Promoters\n- IPO Reports\n- IPO Articles\n- IPO Glossary\n- IPO FAQs",
+      "sort_order": 7
+    }
+  ],
+  "ipo_basis_of_allotment": [],
+  "ipo_expenses": [
+    {
+      "id": "f35c59f8-31ea-4b55-9997-d14201e50535",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "expense_type": "EXPENSE_01",
+      "description": "Fees payable to the BRLM and commissions (including underwriting commission, brokerage and selling commission)",
+      "amount": null,
+      "sort_order": 1,
+      "created_at": "2026-01-22T11:42:11.058Z"
+    },
+    {
+      "id": "03df2feb-6622-4da8-98b3-773082ae6f1d",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "expense_type": "EXPENSE_02",
+      "description": "Selling commission payable to SCSBs for Bids directly procured by them and processing fees payable to SCSBs for Bids (other than Bids submitted by UPI Bidders using the UPI Mechanism) procured by the members of the Syndicate, the Registered Brokers, CRTAs or CDPs and submitted to SCSBs for blocking, Bankers to the Offer, fees payable to the Sponsor Bank for Bids made by RIBs",
+      "amount": null,
+      "sort_order": 2,
+      "created_at": "2026-01-22T11:42:11.058Z"
+    },
+    {
+      "id": "9eded189-a65d-4a35-910f-cd90d8787706",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "expense_type": "EXPENSE_03",
+      "description": "Selling commission and uploading charges payable to members of the Syndicate (including their Sub-Syndicate Members), RTAs, CDPs and Registered Brokers",
+      "amount": null,
+      "sort_order": 3,
+      "created_at": "2026-01-22T11:42:11.058Z"
+    },
+    {
+      "id": "47d7e4d6-af3a-4fe7-8524-cf96c00ce1be",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "expense_type": "EXPENSE_04",
+      "description": "Processing fees payable to the Sponsor Bank",
+      "amount": null,
+      "sort_order": 4,
+      "created_at": "2026-01-22T11:42:11.058Z"
+    },
+    {
+      "id": "9eee76e5-b15b-41f3-84e5-f3c351256e4f",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "expense_type": "EXPENSE_05",
+      "description": "Fees payable to Registrar to the Offer",
+      "amount": null,
+      "sort_order": 5,
+      "created_at": "2026-01-22T11:42:11.058Z"
+    },
+    {
+      "id": "65a4bf5f-25a5-402b-963a-d1c164d632c6",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "expense_type": "EXPENSE_06",
+      "description": "Printing and stationery expenses",
+      "amount": null,
+      "sort_order": 6,
+      "created_at": "2026-01-22T11:42:11.058Z"
+    },
+    {
+      "id": "88de431c-92d4-477d-b588-aa093cc9560f",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "expense_type": "EXPENSE_07",
+      "description": "Advertising and marketing expenses",
+      "amount": null,
+      "sort_order": 7,
+      "created_at": "2026-01-22T11:42:11.058Z"
+    },
+    {
+      "id": "8fc88186-49e1-4846-8a24-9216d6959b2a",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "expense_type": "EXPENSE_08",
+      "description": "Listing fees, SEBI fees, BSE and NSE processing fees, book-building software fees, and other regulatory expenses",
+      "amount": null,
+      "sort_order": 8,
+      "created_at": "2026-01-22T11:42:11.058Z"
+    },
+    {
+      "id": "b8f7a9b6-263d-425a-97cc-ad2ad1cbc7c6",
+      "ipo_id": "a16a23dd-1be5-456c-a16a-50e21a2fdad8",
+      "expense_type": "EXPENSE_09",
+      "description": "Fees payable to legal counsel",
+      "amount": null,
+      "sort_order": 9,
+      "created_at": "2026-01-22T11:42:11.058Z"
+    }
+  ],
+  "_meta": {
+    "extracted_at": "2026-01-22T11:42:11.070Z",
+    "source_file": "input.md",
+    "amounts_unit": "Crores (INR) for issue/financial/objective/expense amounts; Rupees (INR) for price band + retail investment",
+    "coverage": {
+      "ipos": {
+        "filled": 72,
+        "total": 107
+      },
+      "ipo_financials": {
+        "rows": 4,
+        "columns": 18
+      },
+      "ipo_subscription_history": {
+        "rows": 1,
+        "columns": 32
+      },
+      "ipo_gmp_history": {
+        "rows": 0,
+        "columns": 4
+      },
+      "ipo_price_history": {
+        "rows": 0,
+        "columns": 9
+      },
+      "ipo_anchor_investors": {
+        "rows": 0,
+        "columns": 8
+      },
+      "ipo_objectives": {
+        "rows": 4,
+        "columns": 5
+      },
+      "ipo_reservation_categories": {
+        "rows": 8,
+        "columns": 7
+      },
+      "ipo_lot_categories": {
+        "rows": 5,
+        "columns": 6
+      },
+      "ipo_peers": {
+        "rows": 0,
+        "columns": 8
+      },
+      "ipo_faqs": {
+        "rows": 7,
+        "columns": 5
+      },
+      "ipo_basis_of_allotment": {
+        "rows": 0,
+        "columns": 11
+      },
+      "ipo_expenses": {
+        "rows": 9,
+        "columns": 7
+      }
+    },
+    "notes": [
+      "All ids are generated UUIDs; all child rows reference ipos.id via ipo_id.",
+      "subscription_updated_at parsed as IST (+05:30) when present."
+    ]
+  }
+}
