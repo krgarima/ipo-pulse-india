@@ -575,10 +575,16 @@ function main() {
     if (/\b(ltd\.?|limited)\b/i.test(aboutName)) setIfPresent(ipos, 'company_name', aboutName);
   }
 
-  // Type detection
-  const isMainboard = /\bmain-board\s*IPO\b/i.test(md) || /\bmainboard\b/i.test(md);
-  const isSme = /\bBSE SME\b/i.test(md) || /\bSME IPO\b/i.test(md);
-  setIfPresent(ipos, 'type', isSme ? 'SME' : 'MAINBOARD');
+  // Type detection (avoid matching navbar "SME IPO" links by restricting to content after the IPO title).
+  // Order of precedence:
+  // 1) Exchange contains "SME"
+  // 2) IPO FAQ sentence contains "main-boardIPO"/"SME IPO"
+  // 3) Fallback MAINBOARD
+  let inferredType = null;
+  const mdAfterTitlePlain = stripMd(mdAfterTitle);
+  const faqType = mdAfterTitlePlain.match(/\bIPO\s+is\s+(?:a|an)\s+(main-?board|sme)\s*IPO\b/i);
+  if (faqType) inferredType = faqType[1].toLowerCase().startsWith('s') ? 'SME' : 'MAINBOARD';
+  setIfPresent(ipos, 'type', inferredType || 'MAINBOARD');
 
   // Logo
   const logoUrl = extractFirstUrl(md, /!\[[^\]]*\bIPO Logo\b[^\]]*\]\((https?:\/\/[^)]+)\)/i);
@@ -629,6 +635,9 @@ function main() {
   setIfPresent(ipos, 'issue_type', detailsKv['Issue Type'] || ipos.issue_type);
   setIfPresent(ipos, 'sale_type', detailsKv['Sale Type'] || ipos.sale_type);
   setIfPresent(ipos, 'exchange', detailsKv['Listing At'] || ipos.exchange);
+  if (ipos.exchange && /\bsme\b/i.test(ipos.exchange)) {
+    setIfPresent(ipos, 'type', 'SME');
+  }
 
   // IPO date range in one field: "20 to 22 Jan, 2026"
   if (detailsKv['IPO Date']) {
@@ -697,9 +706,18 @@ function main() {
   }
   setIfPresent(ipos, 'shares_pre_issue', parseBigIntFromIndianNumber(issueKv['Share Holding Pre Issue']));
   setIfPresent(ipos, 'shares_post_issue', parseBigIntFromIndianNumber(issueKv['Share Holding Post Issue']));
+  if (issueKv['BSE Script Code / NSE Symbol']) {
+    const v = stripMd(issueKv['BSE Script Code / NSE Symbol']).replace(/\s+/g, ' ').trim();
+    const parts = v.split('/').map(s => s.trim()).filter(Boolean);
+    if (parts.length >= 1) setIfPresent(ipos, 'bse_code', parts[0]);
+    if (parts.length >= 2) setIfPresent(ipos, 'nse_symbol', parts[1]);
+  }
 
-  // IPO Timetable (Tentative) list
-  const timetableIdx = lines.findIndex(l => l.trim() === '## IPO Timetable (Tentative)');
+  // IPO Timetable list (sometimes "## IPO Timetable", sometimes "(Tentative)")
+  const timetableIdx = lines.findIndex(l => {
+    const t = l.trim();
+    return t === '## IPO Timetable' || t === '## IPO Timetable (Tentative)';
+  });
   if (timetableIdx !== -1) {
     for (let i = timetableIdx + 1; i < Math.min(lines.length, timetableIdx + 30); i++) {
       const line = lines[i].trim();
